@@ -1,0 +1,80 @@
+/* The app's blue accent, so the manual and the app feel like one product. */
+:root {
+  --vp-c-brand-1: #0a7cc4;
+  --vp-c-brand-2: #1690d8;
+  --vp-c-brand-3: #16a6ed;
+  --vp-c-brand-soft: rgba(22, 166, 237, 0.14);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #16a6ed 20%, #7b7bff);
+  --vp-font-family-base: "Inter", "Segoe UI", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+}
+.dark {
+  --vp-c-brand-1: #38b6ff;
+  --vp-c-brand-2: #16a6ed;
+  --vp-c-brand-3: #0a7cc4;
+  --vp-c-brand-soft: rgba(56, 182, 255, 0.16);
+}
+/* Screenshots: a thin frame and rounded corners. */
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+}
+.vp-doc figure { margin: 16px 0 24px; }
+.vp-doc figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+/* 対応表の ○ △ × */
+.vp-doc .mark-ok,
+.vp-doc .mark-part,
+.vp-doc .mark-no {
+  font-weight: 700;
+}
+.vp-doc .mark-ok { color: var(--vp-c-green-1); }
+.vp-doc .mark-part { color: var(--vp-c-yellow-1); }
+.vp-doc .mark-no { color: var(--vp-c-red-1); }
+
+/* 見出し（h2）の下線：青から紫へのグラデーション */
+.vp-doc h2 {
+  position: relative;
+  border-top: none;
+  padding-top: 0;
+  padding-bottom: 12px;
+}
+.vp-doc h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 72%;
+  height: 4px;
+  background: linear-gradient(90deg, #16a6ed, #7b7bff);
+  border-radius: 2px;
+}
+
+/* トップの機能カード：上端に細いグラデーション、見出しをブランド色に */
+.VPFeatures .VPFeature {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+.VPFeatures .VPFeature::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #16a6ed, #7b7bff);
+}
+.VPFeatures .VPFeature .title {
+  color: var(--vp-c-brand-1);
+}
+.VPFeatures .VPFeature.link:hover {
+  border-color: var(--vp-c-brand-2);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(22, 166, 237, 0.12);
+}
