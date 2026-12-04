@@ -2,6 +2,19 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
+## v0.3.12 (2026/12/04)
+
+- Neue Quelle „Webcam“ im Panel iFacialMocap / VMC (Probe): liest Ausdrücke (alle 52) und Kopfrichtung von der PC-Webcam. → [Von der Webcam empfangen](./guide/mocap#webcam)
+- Mit der Webcam liest „Körperpose übernehmen“ auch Hände und Arme (mit Handgelenken und Fingern) (Probe).
+
+## v0.3.11 (2026/12/04)
+
+- Neu im Panel iFacialMocap / VMC: „Körper leicht mitbewegen“ (standardmäßig an, 50%). Der Körper dreht sich etwas mit dem Kopf und neigt sich etwas zur anderen Seite, wenn der Kopf sich neigt.
+- „iPhone-IP“ und „Körperpose übernehmen“ sind im Panel immer sichtbar (ausgegraut, wenn nicht nutzbar), daher ändert sich die Panelgröße beim Wechsel der Quelle nicht mehr.
+- Behoben: Haare und andere Schwingteile flogen in den Vorschaubildern der Datenliste umher.
+- Während der Funktionstour geladene Daten werden sofort abgespielt.
+- Schritt 1 der Grundtour geht nach dem Laden eines Modells nicht mehr von selbst weiter; bei Bedarf neu laden und „Weiter“ drücken.
+
 ## v0.3.10 (2026/12/04)
 
 - Karten der geführten Tour zeigen jetzt „Drücke im Rahmen“, „Nur ansehen“ usw. Zu drückende Stellen bekommen einen leuchtenden Rahmen, reine Ansichtsstellen einen gestrichelten; wer etwas drückt, das die Anleitung nicht erlaubt, bekommt einen Hinweis.

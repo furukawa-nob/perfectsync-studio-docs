@@ -22,6 +22,7 @@ Press **iFacialMocap / VMC** in the top bar to open the panel. Receiving and rec
 
 - **iPhone IP (optional)**: if entered, data is accepted only from that iPhone. Usually you can leave it empty.
 - **Apply head motion**: moves the head's direction too.
+- **Move the body a little**: the body follows the head slightly (it turns a little the same way when the head turns, and leans a little the other way when the head tilts). Change the strength with the slider. A body pose received over VMC is used instead when present.
 
 ::: warning The port is used by another app
 If a red warning appears, close the app using that port (VSeeFace, Warudo, etc.) or change the receive port.
@@ -37,6 +38,25 @@ The expressions (Perfect Sync) and the head and eye directions are received. Tur
 
 ::: warning You cannot receive on the port VMC output uses
 When receiving and sending on the same PC, change one of the ports.
+:::
+
+## Receiving from the webcam (trial) {#webcam}
+
+Even without an iPhone, the PC's webcam can read expressions and the head's direction. It is less precise than an iPhone (iFacialMocap).
+
+1. Choose **Webcam** as the source.
+2. Choose the camera under **Camera** (usually "Default camera" is fine).
+3. Press **Test expressions**. The first time takes a moment to prepare.
+
+- When your face is in view the status says "receiving"; otherwise it says that no face is found.
+- Turn on **Apply body pose** to read the hands and arms too (wrists and fingers included). Arms rest at the sides while a hand is out of view.
+- Recording, playback, export and VMC output work as with iFacialMocap.
+
+::: details More details
+- The image never leaves the PC; it is read inside the app.
+- It uses Google's MediaPipe (Apache-2.0).
+- One camera cannot see depth, so the hands are placed at a fixed distance in front of the body.
+- If the camera cannot be used, check in Windows Settings (Privacy & security → Camera) that desktop apps may use it.
 :::
 
 ## Sending over VMC {#vmc-send}

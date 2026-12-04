@@ -2,6 +2,19 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v0.3.12 (2026/12/04)
+
+- New source "Webcam" in the iFacialMocap / VMC panel (trial): reads expressions (all 52) and the head's direction from the PC's webcam. → [Receiving from the webcam](./guide/mocap#webcam)
+- With the webcam, "Apply body pose" also reads the hands and arms (wrists and fingers included) (trial).
+
+## v0.3.11 (2026/12/04)
+
+- New "Move the body a little" in the iFacialMocap / VMC panel (on, 50% by default). The body turns slightly with the head and leans slightly the other way when the head tilts.
+- "iPhone IP" and "Apply body pose" are always shown in the panel (greyed out when they do not apply), so switching the source no longer resizes the panel.
+- Fixed hair and other swaying parts flying about in the data list thumbnails.
+- Data loaded during the feature tour now plays right away.
+- Step 1 of the basic tour no longer moves on by itself after loading a model; load again if needed, then press "Next".
+
 ## v0.3.10 (2026/12/04)
 
 - Guided tour cards now say "Press inside the frame", "Look only" and so on. Places to press get a glowing frame, look-only places a dotted one, and pressing something the guide does not allow says so.

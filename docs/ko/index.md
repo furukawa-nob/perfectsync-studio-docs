@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 최신：v0.3.10 (2026/12/04)
+      text: 최신：v0.3.12 (2026/12/04)
       link: /ko/changelog
     - theme: alt
       text: YouTube에서 사용법 보기(준비 중)
@@ -62,6 +62,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 최신 업데이트
+
+**v0.3.12 (2026/12/04)**
+
+- 수신 소스에 '웹캠' 추가(시험판). 표정·머리·손을 읽습니다
+
+**v0.3.11 (2026/12/04)**
+
+- '몸도 조금 움직이기': 머리에 맞춰 몸도 조금 움직임
+- 데이터 목록 썸네일에서 머리카락이 날뛰던 문제 수정
 
 **v0.3.10 (2026/12/04)**
 

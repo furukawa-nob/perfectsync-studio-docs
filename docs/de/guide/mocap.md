@@ -22,6 +22,7 @@ Drücken Sie **iFacialMocap / VMC** in der oberen Leiste. Oben Empfang und Aufna
 
 - **iPhone-IP (optional)**: wenn eingetragen, werden nur Daten von diesem iPhone angenommen. Meist kann das Feld leer bleiben.
 - **Kopfbewegung übernehmen**: bewegt auch die Kopfrichtung.
+- **Körper leicht mitbewegen**: der Körper folgt dem Kopf ein wenig (er dreht sich etwas mit und neigt sich etwas zur anderen Seite, wenn der Kopf sich neigt). Die Stärke stellt der Regler ein. Kommt eine Körperpose per VMC, wird diese verwendet.
 
 ::: warning Der Port wird von einer anderen App verwendet
 Erscheint eine rote Warnung, schließen Sie die App, die den Port nutzt (VSeeFace, Warudo usw.), oder ändern Sie den Empfangsport.
@@ -37,6 +38,25 @@ Empfangen werden die Ausdrücke (Perfect Sync) sowie Kopf- und Blickrichtung. Mi
 
 ::: warning Empfang nicht auf dem Port von VMC senden
 Wenn auf demselben PC empfangen und gesendet wird, ändern Sie einen der Ports.
+:::
+
+## Von der Webcam empfangen (Probe) {#webcam}
+
+Auch ohne iPhone kann die Webcam des PCs Ausdrücke und Kopfrichtung lesen. Sie ist ungenauer als ein iPhone (iFacialMocap).
+
+1. Wählen Sie **Webcam** als Quelle.
+2. Wählen Sie unter **Kamera** die Kamera (meist passt „Standardkamera“).
+3. Drücken Sie **Ausdrücke testen**. Beim ersten Mal dauert die Vorbereitung einen Moment.
+
+- Ist Ihr Gesicht im Bild, läuft der Empfang; sonst erscheint, dass kein Gesicht gefunden wurde.
+- Schalten Sie **Körperpose übernehmen** ein, um auch Hände und Arme (mit Handgelenken und Fingern) zu lesen. Ist eine Hand nicht im Bild, bleibt der Arm unten.
+- Aufnahme, Wiedergabe, Export und VMC senden funktionieren wie bei iFacialMocap.
+
+::: details Mehr Details
+- Das Bild verlässt den PC nicht; es wird in der App ausgewertet.
+- Verwendet wird MediaPipe von Google (Apache-2.0).
+- Eine Kamera sieht keine Tiefe, daher werden die Hände in festem Abstand vor dem Körper angenommen.
+- Funktioniert die Kamera nicht, prüfen Sie in den Windows-Einstellungen (Datenschutz und Sicherheit → Kamera), ob Desktop-Apps die Kamera verwenden dürfen.
 :::
 
 ## Per VMC senden {#vmc-send}

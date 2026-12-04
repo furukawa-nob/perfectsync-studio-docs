@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v0.3.10（2026/12/04）
+      text: 最新：v0.3.12（2026/12/04）
       link: /changelog
     - theme: alt
       text: YouTubeで使い方を見る（準備中）
@@ -64,6 +64,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新の更新
+
+**v0.3.12（2026/12/04）**
+
+- 受信元に「Webカメラ」を追加（試作）。表情・頭・手を読み取ります
+
+**v0.3.11（2026/12/04）**
+
+- 頭の動きに合わせて体も少し動く「体も少し動かす」
+- データ一覧のサムネイルで髪が暴れる不具合を修正
 
 **v0.3.10（2026/12/04）**
 

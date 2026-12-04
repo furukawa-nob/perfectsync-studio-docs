@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Latest: v0.3.10 (2026/12/04)"
+      text: "Latest: v0.3.12 (2026/12/04)"
       link: /en/changelog
     - theme: alt
       text: How-to videos on YouTube (coming soon)
@@ -62,6 +62,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Latest updates
+
+**v0.3.12 (2026/12/04)**
+
+- New source "Webcam" (trial): reads expressions, head and hands
+
+**v0.3.11 (2026/12/04)**
+
+- "Move the body a little": the body follows the head slightly
+- Fixed hair flying about in the data list thumbnails
 
 **v0.3.10 (2026/12/04)**
 

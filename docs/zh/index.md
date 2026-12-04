@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v0.3.10（2026/12/04）
+      text: 最新：v0.3.12（2026/12/04）
       link: /zh/changelog
     - theme: alt
       text: 在 YouTube 观看教程（准备中）
@@ -62,6 +62,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新更新
+
+**v0.3.12（2026/12/04）**
+
+- 接收来源新增“网络摄像头”（试用），读取表情、头部和手
+
+**v0.3.11（2026/12/04）**
+
+- “身体也稍微动”：身体随头部稍微动
+- 修正了数据列表缩略图中头发乱飞的问题
 
 **v0.3.10（2026/12/04）**
 
