@@ -2,6 +2,13 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v0.3.10 (2026/12/04)
+
+- Guided tour cards now say "Press inside the frame", "Look only" and so on. Places to press get a glowing frame, look-only places a dotted one, and pressing something the guide does not allow says so.
+- Fixed the "iFacialMocap / VMC" and "VMC output" steps of the feature tour for the combined panel ("target not found").
+- In the basic tour, opening another model from "Recent models" now returns to the model you loaded first when you press "Next".
+- The expression type comparison opens faster, with a loading indicator in the middle of the screen while it is being prepared.
+
 ## v0.3.9 (2026/12/04)
 
 - Opening data made with v0.3.6 or earlier (with only the upper and lower lip ω mouth) now adds "ω mouth (both lips)" automatically. No other BlendShape is renumbered.

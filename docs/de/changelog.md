@@ -2,6 +2,13 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
+## v0.3.10 (2026/12/04)
+
+- Karten der geführten Tour zeigen jetzt „Drücke im Rahmen“, „Nur ansehen“ usw. Zu drückende Stellen bekommen einen leuchtenden Rahmen, reine Ansichtsstellen einen gestrichelten; wer etwas drückt, das die Anleitung nicht erlaubt, bekommt einen Hinweis.
+- Die Schritte „iFacialMocap / VMC“ und „VMC senden“ der Funktionstour an das zusammengelegte Panel angepasst („Ziel nicht gefunden“).
+- Wird in der Grundtour unter „Zuletzt verwendete Modelle“ ein anderes Modell geöffnet, kehrt „Weiter“ zum zuerst geladenen Modell zurück.
+- Der Vergleich der Ausdruckstypen öffnet schneller; während der Vorbereitung erscheint in der Bildschirmmitte eine Ladeanzeige.
+
 ## v0.3.9 (2026/12/04)
 
 - Beim Öffnen von Daten aus v0.3.6 oder älter (mit nur Ober- und Unterlippe beim ω-Mund) wird „ω-Mund (beide Lippen)“ automatisch hinzugefügt. Andere BlendShapes werden nicht umnummeriert.

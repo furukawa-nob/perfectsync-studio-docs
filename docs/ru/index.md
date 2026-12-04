@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Последняя: v0.3.9 (2026/12/04)"
+      text: "Последняя: v0.3.10 (2026/12/04)"
       link: /ru/changelog
     - theme: alt
       text: Видео на YouTube (скоро)
@@ -62,6 +62,11 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Последние изменения
+
+**v0.3.10 (2026/12/04)**
+
+- Тур показывает, где нажимать, а где только смотреть
+- Сравнение типов выражений быстрее
 
 **v0.3.9 (2026/12/04)**
 

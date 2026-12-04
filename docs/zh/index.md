@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v0.3.9（2026/12/04）
+      text: 最新：v0.3.10（2026/12/04）
       link: /zh/changelog
     - theme: alt
       text: 在 YouTube 观看教程（准备中）
@@ -62,6 +62,11 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新更新
+
+**v0.3.10（2026/12/04）**
+
+- 引导教程中能分清“要按的位置”和“仅查看”
+- 表情类型对比更快
 
 **v0.3.9（2026/12/04）**
 
