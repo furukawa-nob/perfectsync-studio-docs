@@ -30,8 +30,7 @@ const guide = [
       {text: '表情を調整する', link: '/guide/edit'},
       {text: 'ルック（見た目の補正）', link: '/guide/look'},
       {text: '品質診断', link: '/guide/quality'},
-      {text: 'iFacialMocap・VMC で動かす・録画', link: '/guide/mocap'},
-      {text: 'VMC で送信する', link: '/guide/vmc'}
+      {text: 'iFacialMocap・VMC', link: '/guide/mocap'}
     ]
   },
   {

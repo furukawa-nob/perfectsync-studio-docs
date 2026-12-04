@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v0.3.6（2026/12/04）
+      text: 最新：v0.3.8（2026/12/04）
       link: /changelog
     - theme: alt
       text: YouTubeで使い方を見る（準備中）
@@ -40,8 +40,8 @@ features:
   - title: 表情シート
     details: 表情の一覧画像を作れます。三面図や写真風のフレームも付けられ、PNG と PDF で書き出せます。
     link: /guide/sheet
-  - title: iPhone や VMC で動かして確認
-    details: iFacialMocap や VMC Protocol（ほかのアプリ）の動きをそのまま表示。録画して、あとから何度でも再生できます。BVH・VRMアニメーションでも書き出せます（実験的）。
+  - title: iPhone や VMC で動かして確認・送信
+    details: iFacialMocap や VMC Protocol（ほかのアプリ）の動きをそのまま表示。録画して何度でも再生でき、今の表情を VMC で別のアプリへ送ることもできます。
     link: /guide/mocap
 ---
 
@@ -64,6 +64,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新の更新
+
+**v0.3.8（2026/12/04）**
+
+- アプリ設定の「マニュアル」ボタンから、このマニュアルを開けるように
+
+**v0.3.7（2026/12/04）**
+
+- 「アプリを終了しますか？」は、保存していない変更があるときだけ出るように
+- ω口（猫口）に、上下一緒に動く「ω口（上下）」を追加
 
 **v0.3.6（2026/12/04）**
 

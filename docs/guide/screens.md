@@ -13,7 +13,7 @@
 | 保存 | 作業の保存と、設定データの書き出し。→ [保存と書き出し](./export) |
 | 表情シート | 表情の一覧画像を作ります。→ [表情シート](./sheet) |
 | VRMを書き出す | VRM を書き出します。 |
-| iFacialMocap / VMC | 動きの受信・録画と VMC 送信。→ [動かす・録画](./mocap)・[VMC 送信](./vmc) |
+| iFacialMocap / VMC | 動きの受信・録画と VMC 送信。→ [iFacialMocap・VMC](./mocap) |
 | 歯車 | アプリ設定。→ [アプリ設定](./settings) |
 
 ## 調整画面
