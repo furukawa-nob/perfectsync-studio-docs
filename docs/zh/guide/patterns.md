@@ -8,6 +8,12 @@
 | B：动态 | 幅度大而清晰 |
 | C：平衡 | 介于 A 和 B 之间（较小的嘴，带笑意的眼周） |
 
+<figure class="abc-compare">
+<video src="/images/abc-types.mp4" poster="/images/abc-types.webp" autoplay loop muted playsinline width="1200" height="416" aria-label="从左到右：A 自然、B 动态、C 平衡的表情对比"></video>
+<div class="abc-labels"><span>A：自然</span><span>B：动态</span><span>C：平衡</span></div>
+<figcaption>同一个表情从 0% 到 100% 的差异（与应用创建界面中的示例相同）</figcaption>
+</figure>
+
 ::: details 可切换的形状（19 个）
 - 嘴：左右移动、嘟起、横向拉伸、抿紧、下唇内卷、闭合
 - 下巴：张开、左右

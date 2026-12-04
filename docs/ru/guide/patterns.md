@@ -8,6 +8,12 @@
 | B: динамичный | Крупно и чётко |
 | C: сбалансированный | Между A и B (рот поменьше, улыбающиеся глаза) |
 
+<figure class="abc-compare">
+<video src="/images/abc-types.mp4" poster="/images/abc-types.webp" autoplay loop muted playsinline width="1200" height="416" aria-label="Сравнение выражений слева направо: A естественный, B динамичный, C сбалансированный"></video>
+<div class="abc-labels"><span>A: естественный</span><span>B: динамичный</span><span>C: сбалансированный</span></div>
+<figcaption>Одно и то же выражение от 0% до 100% (тот же образец, что на экране создания в приложении)</figcaption>
+</figure>
+
 ::: details Переключаемые формы (19)
 - Рот: влево/вправо, вытянуть, растянуть, сжать, подвернуть нижнюю губу, закрыть
 - Челюсть: открыть, влево/вправо

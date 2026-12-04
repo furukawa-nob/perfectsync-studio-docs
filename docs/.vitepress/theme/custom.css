@@ -105,3 +105,16 @@
 @media (min-width: 1680px) {
   :root { --vp-layout-max-width: 1680px; }
 }
+
+/* Click-to-zoom for pictures in pages (theme/zoom.ts) */
+.vp-doc img:not(a img) { cursor: zoom-in; }
+.ps-zoom { position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; background: rgba(0, 0, 0, .82); opacity: 0; transition: opacity .2s; cursor: zoom-out; }
+.ps-zoom.open { opacity: 1; }
+.ps-zoom img { max-width: min(96vw, 1800px); max-height: calc(100vh - 96px); object-fit: contain; border-radius: 8px; box-shadow: 0 12px 48px rgba(0, 0, 0, .5); }
+.ps-zoom p { margin: 0; color: #fff; font-size: 14px; text-align: center; }
+
+/* Expression types A / B / C: the comparison video with its column labels */
+.abc-compare { margin: 20px 0; }
+.abc-compare video { display: block; width: 100%; height: auto; border-radius: 8px; }
+.abc-labels { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 8px; text-align: center; font-weight: 600; font-size: 14px; }
+.abc-compare figcaption { margin-top: 4px; text-align: center; font-size: 13px; color: var(--vp-c-text-2); }

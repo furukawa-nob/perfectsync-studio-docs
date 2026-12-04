@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Neueste: v0.3.8 (2026/12/04)"
+      text: "Neueste: v0.3.9 (2026/12/04)"
       link: /de/changelog
     - theme: alt
       text: Videoanleitungen auf YouTube (in Arbeit)
@@ -62,6 +62,10 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Neueste Änderungen
+
+**v0.3.9 (2026/12/04)**
+
+- Beim Öffnen älterer Daten wird „ω-Mund (beide Lippen)“ automatisch hinzugefügt
 
 **v0.3.8 (2026/12/04)**
 

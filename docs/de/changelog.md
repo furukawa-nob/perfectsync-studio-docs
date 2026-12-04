@@ -2,6 +2,10 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
+## v0.3.9 (2026/12/04)
+
+- Beim Öffnen von Daten aus v0.3.6 oder älter (mit nur Ober- und Unterlippe beim ω-Mund) wird „ω-Mund (beide Lippen)“ automatisch hinzugefügt. Andere BlendShapes werden nicht umnummeriert.
+
 ## v0.3.8 (2026/12/04)
 
 - Die Schaltfläche **Handbuch** unter „Support“ in den App-Einstellungen öffnet jetzt dieses Handbuch.

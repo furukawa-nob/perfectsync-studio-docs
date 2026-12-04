@@ -8,6 +8,12 @@ Differences in how the mouth, brows and so on move. Available for VRoid models.
 | B: Dynamic | Big and clear |
 | C: Balanced | Between A and B (a smaller mouth, smiling eyes) |
 
+<figure class="abc-compare">
+<video src="/images/abc-types.mp4" poster="/images/abc-types.webp" autoplay loop muted playsinline width="1200" height="416" aria-label="Expression comparison, from left: A Natural, B Dynamic, C Balanced"></video>
+<div class="abc-labels"><span>A: Natural</span><span>B: Dynamic</span><span>C: Balanced</span></div>
+<figcaption>The same expression going from 0% to 100% (the same sample as on the app's Create screen)</figcaption>
+</figure>
+
 ::: details Shapes that can be switched (19)
 - Mouth: left/right, pucker, stretch, press, roll the lower lip in, close
 - Jaw: open, left/right

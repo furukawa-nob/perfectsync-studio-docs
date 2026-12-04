@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v0.3.8（2026/12/04）
+      text: 最新：v0.3.9（2026/12/04）
       link: /changelog
     - theme: alt
       text: YouTubeで使い方を見る（準備中）
@@ -64,6 +64,10 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新の更新
+
+**v0.3.9（2026/12/04）**
+
+- 古いデータを開くと「ω口（上下）」を自動で追加
 
 **v0.3.8（2026/12/04）**
 

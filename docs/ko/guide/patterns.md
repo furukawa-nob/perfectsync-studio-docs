@@ -8,6 +8,12 @@
 | B: 다이내믹 | 크고 뚜렷함 |
 | C: 밸런스 | A와 B의 중간(작은 입, 웃는 눈매) |
 
+<figure class="abc-compare">
+<video src="/images/abc-types.mp4" poster="/images/abc-types.webp" autoplay loop muted playsinline width="1200" height="416" aria-label="왼쪽부터 A 내추럴, B 다이내믹, C 밸런스 표정 비교"></video>
+<div class="abc-labels"><span>A: 내추럴</span><span>B: 다이내믹</span><span>C: 밸런스</span></div>
+<figcaption>같은 표정을 0% → 100%로 했을 때의 차이(앱 생성 화면과 같은 예시)</figcaption>
+</figure>
+
 ::: details 바꿀 수 있는 형태(19개)
 - 입: 좌우 움직임, 오므리기, 옆으로 당기기, 꾹 다물기, 아랫입술 말아 넣기, 다물기
 - 턱: 벌리기, 좌우

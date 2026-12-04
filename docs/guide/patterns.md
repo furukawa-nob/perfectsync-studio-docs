@@ -8,6 +8,12 @@
 | B：ダイナミック | 大きくはっきり |
 | C：バランス | A と B の中間（小さめの口、にこっとした目もと） |
 
+<figure class="abc-compare">
+<video src="/images/abc-types.mp4" poster="/images/abc-types.webp" autoplay loop muted playsinline width="1200" height="416" aria-label="左から A ナチュラル、B ダイナミック、C バランスの表情比較"></video>
+<div class="abc-labels"><span>A：ナチュラル</span><span>B：ダイナミック</span><span>C：バランス</span></div>
+<figcaption>同じ表情を 0% → 100% にしたときの違い（アプリの作成画面と同じ見本）</figcaption>
+</figure>
+
 ::: details 切り替えられる形状（19 個）
 - 口：左右の動き、すぼめる、横に引く、押し付ける、下唇を巻き込む、閉じる
 - あご：開く、左右

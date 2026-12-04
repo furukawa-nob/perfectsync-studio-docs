@@ -8,6 +8,12 @@ Unterschiede darin, wie sich Mund, Brauen usw. bewegen. Für VRoid-Modelle verf�
 | B: dynamisch | Groß und deutlich |
 | C: ausgewogen | Zwischen A und B (kleinerer Mund, lächelnde Augen) |
 
+<figure class="abc-compare">
+<video src="/images/abc-types.mp4" poster="/images/abc-types.webp" autoplay loop muted playsinline width="1200" height="416" aria-label="Ausdrucksvergleich von links: A natürlich, B dynamisch, C ausgewogen"></video>
+<div class="abc-labels"><span>A: natürlich</span><span>B: dynamisch</span><span>C: ausgewogen</span></div>
+<figcaption>Derselbe Ausdruck von 0% bis 100% (dasselbe Beispiel wie im Erstellen-Bildschirm der App)</figcaption>
+</figure>
+
 ::: details Umschaltbare Formen (19)
 - Mund: links/rechts, spitzen, breit ziehen, pressen, Unterlippe einrollen, schließen
 - Kiefer: öffnen, links/rechts

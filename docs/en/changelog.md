@@ -2,6 +2,10 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v0.3.9 (2026/12/04)
+
+- Opening data made with v0.3.6 or earlier (with only the upper and lower lip ω mouth) now adds "ω mouth (both lips)" automatically. No other BlendShape is renumbered.
+
 ## v0.3.8 (2026/12/04)
 
 - The **Manual** button under "Support" in the app settings now opens this manual.
