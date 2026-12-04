@@ -19,7 +19,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v0.3.3（2026/12/02）
+      text: 最新：v0.3.6（2026/12/04）
       link: /changelog
     - theme: alt
       text: YouTubeで使い方を見る
@@ -44,18 +44,18 @@ features:
     details: 表情の一覧画像を作れます。三面図や写真風のフレームも付けられ、PNG と PDF で書き出せます。
     link: /guide/sheet
   - title: iPhone や VMC で動かして確認
-    details: iFacialMocap や VMC Protocol（ほかのアプリ）の動きをそのまま表示。録画して、あとから何度でも再生できます。
+    details: iFacialMocap や VMC Protocol（ほかのアプリ）の動きをそのまま表示。録画して、あとから何度でも再生できます。BVH・VRMアニメーションでも書き出せます（実験的）。
     link: /guide/mocap
 ---
 
 ## 最新の更新
 
-**v0.3.3（2026/12/02）**
+**v0.3.6（2026/12/04）**
 
-- VMC Protocol での受信に対応（表情・頭と目の向き・体のポーズ）
-- 目線の BlendShape がないモデルでも、目線で目が動くように
-- 「今の表情を調整する」でも特殊効果を追加できるように
-- ルックの並びの変更、全体の目の奥行きのリアルタイム表示、あご先の影の補正
-- 一時停止ボタンの常時表示、データ一覧で選ぶとそのまま再生
+- iFacialMocap と VMC を 1 つのボタンにまとめ、パネルを動かせるように
+- VMC の体の動きも録画・再生できるように
+- 録画を BVH・VRMアニメーションでも書き出せるように（実験的）
+- 特殊効果「頬染め・斜線薄め」、ハート目を大きく
+- 保存後に「未保存の変更があります」と出る不具合を修正
 
 これまでの変更は [更新履歴](./changelog) にまとめています。

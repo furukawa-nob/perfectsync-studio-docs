@@ -13,8 +13,7 @@
 | 保存 | 上書き保存・名前を付けて保存・設定データの書き出しを選べます。→ [保存と書き出し](./export) |
 | 表情シート | 表情の一覧画像を作ります。→ [表情シート](./sheet) |
 | VRMを書き出す | 設定した表情で VRM を書き出します。 |
-| iFacialMocap | iPhone からの動きの受信と録画です。→ [iFacialMocap で動かす・録画](./mocap) |
-| VMC送信 | 今の表情を VMC Protocol で送ります。→ [VMC で送信する](./vmc) |
+| iFacialMocap / VMC | iPhone や VMC Protocol からの動きの受信と録画、VMC 送信です。ランプは受信中が緑、送信中が赤。→ [iFacialMocap・VMC で動かす・録画](./mocap)・[VMC で送信する](./vmc) |
 | 歯車 | アプリ設定です。→ [アプリ設定](./settings) |
 
 ## 読込・作成・調整の画面
