@@ -1,0 +1,86 @@
+---
+layout: page
+
+hero:
+  name: PerfectSync PreStar
+  text: 퍼펙트 싱크를 간단하게.
+  tagline: VRoid 모델에 최적화된 퍼펙트 싱크 제작 도구. VRoid 이외의 VRM 모델도 지원하며, 표정 생성·조정·동작 확인·내보내기를 하나의 앱에서 할 수 있습니다.
+  actions:
+    - theme: brand
+      text: 시작하기
+      link: /ko/guide/first
+    - theme: alt
+      text: 자주 묻는 질문
+      link: /ko/faq
+    - theme: alt
+      text: BOOTH
+      link: https://furukaworks.booth.pm/
+    - theme: alt
+      text: 최신：v0.3.8 (2026/12/04)
+      link: /ko/changelog
+    - theme: alt
+      text: YouTube에서 사용법 보기(준비 중)
+      link: hettps://kari.com
+
+features:
+  - title: 52개 표정을 자동 생성
+    details: VRoid 모델이라면 얼굴 형태를 바탕으로 퍼펙트 싱크 52개 표정을 자동으로 만듭니다.
+    link: /ko/guide/create
+  - title: 표정 타입 A / B / C
+    details: 내추럴·다이내믹·밸런스 3가지 타입 중에서 고를 수 있습니다. 만든 뒤에도 표정마다 바꿀 수 있습니다.
+    link: /ko/guide/patterns
+  - title: 특수 효과
+    details: 볼 홍조·테헤·하트 눈·눈물·꼭 감은 눈(><) 등 13개의 예시 표정과 효과 슬라이더를 추가할 수 있습니다. 직접 그린 이미지도 효과로 쓸 수 있습니다.
+    link: /ko/guide/special-effects
+  - title: 룩
+    details: 아웃라인·림 라이트·음영·눈의 가동 범위를 VRoid Studio와 같은 눈금으로 조정합니다. 얼굴 노멀과 입가의 선도 다듬을 수 있습니다.
+    link: /ko/guide/look
+  - title: 표정 시트
+    details: 표정 목록 이미지를 만듭니다. 삼면도나 사진풍 프레임을 붙여 PNG와 PDF로 내보낼 수 있습니다.
+    link: /ko/guide/sheet
+  - title: iPhone이나 VMC로 움직여 확인·송신
+    details: iFacialMocap이나 VMC Protocol(다른 앱)의 움직임을 그대로 표시합니다. 녹화해서 몇 번이든 재생할 수 있고, 현재 표정을 VMC로 다른 앱에 보낼 수도 있습니다.
+    link: /ko/guide/mocap
+---
+
+<script setup>
+import {VPButton, VPHomeFeatures} from 'vitepress/theme';
+</script>
+
+<div class="home-top">
+<section class="ps-hero">
+<div class="ps-hero-glow" aria-hidden="true"></div>
+<img class="ps-lockup ps-lockup-light" src="/prestar-logo.png" :alt="$frontmatter.hero.name" width="1312" height="330">
+<img class="ps-lockup ps-lockup-dark" src="/prestar-logo-dark.png" :alt="$frontmatter.hero.name" width="1312" height="330">
+<h1 class="ps-title">{{ $frontmatter.hero.text }}</h1>
+<p class="ps-tagline">{{ $frontmatter.hero.tagline }}</p>
+<div class="ps-actions">
+<VPButton v-for="a in $frontmatter.hero.actions" :key="a.text" tag="a" size="medium" :theme="a.theme" :text="a.text" :href="a.link" />
+</div>
+</section>
+<VPHomeFeatures />
+<div class="home-news vp-doc">
+
+## 최신 업데이트
+
+**v0.3.8 (2026/12/04)**
+
+- 앱 설정의 '설명서' 버튼으로 이 설명서를 열 수 있게 됨
+
+**v0.3.7 (2026/12/04)**
+
+- '앱을 종료하시겠습니까?'는 저장하지 않은 변경 사항이 있을 때만 표시
+- ω 입(고양이 입)에 위아래 입술이 함께 움직이는 'ω 입 (위아래)' 추가
+
+**v0.3.6 (2026/12/04)**
+
+- iFacialMocap과 VMC를 하나의 버튼으로 합치고, 패널을 옮길 수 있게 함
+- VMC의 몸 움직임도 녹화·재생 가능
+- 녹화를 BVH·VRM 애니메이션으로도 내보내기(실험적)
+- 특수 효과 '볼 홍조·옅은 사선' 추가, 하트 눈을 크게
+- 저장 후 '저장하지 않은 변경 사항'이 표시되던 문제 수정
+
+이전 변경 사항은 [업데이트 내역](./changelog)에 정리되어 있습니다.
+
+</div>
+</div>

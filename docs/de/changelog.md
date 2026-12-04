@@ -1,0 +1,165 @@
+# Änderungsprotokoll
+
+Änderungen der Vollversion (Betatestversion), neueste zuerst.
+
+## v0.3.8 (2026/12/04)
+
+- Die Schaltfläche **Handbuch** unter „Support“ in den App-Einstellungen öffnet jetzt dieses Handbuch.
+
+## v0.3.7 (2026/12/04)
+
+- „App beenden?“ beim Schließen erscheint nur noch bei ungespeicherten Änderungen. Ist kein Modell geöffnet, wurde seit dem Öffnen nichts geändert oder gerade gespeichert, schließt die App einfach.
+- Der ω-Mund (Katzenmund) bekommt „ω-Mund (beide Lippen)“, der beide Lippen zusammen bewegt. → [Ausdrücke erstellen](./guide/create)
+
+## v0.3.6 (2026/12/04)
+
+### iFacialMocap und VMC
+
+- iFacialMocap und VMC senden in der oberen Leiste sind jetzt eine Schaltfläche „iFacialMocap / VMC“. Das Panel lässt sich beliebig verschieben. → [iFacialMocap und VMC](./guide/mocap)
+- Lampe der Schaltfläche: grün beim Empfangen, rot beim Senden per VMC, abwechselnd blinkend bei beidem.
+- Ist bei VMC „Körperpose übernehmen“ an, lassen sich auch Körperbewegungen aufnehmen und abspielen.
+- Aufnahmen lassen sich auch als BVH (Körper und Kopf) und VRM-Animation `.vrma` (Körper, Kopf, Ausdrücke) exportieren (experimentell). → [Exportformate](./guide/mocap#export-formats)
+- Aufnahmen in der Datenliste zeigen ihre Quelle (iFacialMocap / VMC).
+
+### Spezialeffekte und Anpassen-Bildschirm
+
+- Neuer Spezialeffekt „Erröten – leichte Schraffur“.
+- Die Herzen in den Herzaugen sind 1,35-mal größer.
+- Beim Umsortieren von Ausdrücken per Ziehen zeigt eine Linie die Zielposition.
+- Die Überschrift im Vergleichsmenü heißt jetzt „Referenzmodell hinzufügen/ändern“.
+- Auch die BlendShape-Liste scrollt sanft.
+- Position und Abstände von Schaltflächen und Rahmen im Anpassen- und Ladebildschirm überarbeitet.
+
+### Fehlerbehebungen
+
+- „Ungespeicherte Änderungen“ nach der Rückkehr aus „Speichern unter“ behoben.
+- Einige ruckelnde Effekte entlastet.
+
+## v0.3.5 (2026/12/03)
+
+- Bei aktivem L/R synchron stimmen die Ausdruckstypen (A / B / C) zwischen linken und rechten BlendShapes überein (auch bei Formen, deren Namen kein Links/Rechts-Paar bilden).
+- Bei aktivem L/R synchron zeigt die BlendShape-Liste die Formen der rechten Seite in der linken Zeile. Unterscheiden sich die Typen, hat die Auswahl rechts einen gestrichelten Rahmen.
+- Behoben: Beim Blick von unten auf den halbgeschlossenen Blick wirkte die Iris hinter dem Lid abgeschnitten.
+- Gespeicherte Daten: Ein Klick auf eine Karte lädt die Daten (die Schaltfläche „Diese Daten laden“ entfällt).
+- Referenzmodelle lassen sich über das Menü „Vergleich“ im Anpassen-Bildschirm laden (aus einer VRM-Datei oder aus gespeicherten Daten). → [Ausdruckstypen A / B / C](./guide/patterns#compare)
+
+## v0.3.4 (2026/12/03)
+
+- Halbgeschlossenen Blick neu gemacht (VRoid-Modelle). Das Oberlid wird eine gerade Linie von Ende zu Ende, die Iris ist oben flach abgeschnitten. Das Unterlid behält die übliche Form des Modells.
+- Die Lidhöhe des halbgeschlossenen Blicks richtet sich jetzt danach, wie weit das Auge offen ist, nicht nach der Irisgröße (für weiter geöffnet die Ausdrucksstärke auf etwa 80% setzen).
+
+## v0.3.3 (2026/12/02)
+
+### VMC-Empfang
+
+- Empfang per VMC Protocol. Stellen Sie im iFacialMocap-Panel die Quelle auf „VMC Protocol“, um Perfect-Sync-Ausdrücke sowie Kopf- und Blickrichtung aus anderen Apps zu empfangen (Empfangsport standardmäßig 39539). → [iFacialMocap und VMC](./guide/mocap)
+- Auch die Körperpose (Arme, Hände, Beine usw.) lässt sich übernehmen („Körperpose übernehmen“ an/aus; wird nicht aufgenommen).
+- Per VMC empfangene Ausdrücke und Kopf-/Augenbewegungen lassen sich wie bei iFacialMocap aufnehmen und abspielen.
+- Kein Empfang auf demselben Port wie VMC senden (Sie würden Ihre eigenen Werte empfangen).
+
+### Blick, Pause, Datenliste
+
+- Modelle ohne Blick-BlendShapes (eyeLook) bewegen ihre Augen jetzt mit dem Blick aus iFacialMocap oder VMC. Augenbewegungen werden auch in Aufnahmen gespeichert.
+- Die Schaltfläche „Pause“ steht immer neben „Abspielen“ (nutzbar beim Empfangen und beim Abspielen einer Aufnahme).
+- Die Wahl einer Aufnahme in der Datenliste lädt und spielt sie sofort ab.
+
+### Laden, Spezialeffekte
+
+- Auch „Vorhandene Ausdrücke anpassen“ fragt, ob Spezialeffekte hinzugefügt werden. So lassen sich Modellen mit Perfect Sync aus einer anderen App nur Spezialeffekte hinzufügen.
+- Behoben: Bei zugekniffenen Augen (><) blieben außerhalb der Augenwinkel manchmal Enden von Wimpern und Lidstrich sichtbar.
+
+### Look, Ausdrucksbogen
+
+- Der Look ist jetzt in der Reihenfolge „Augentiefe → Look → Normalen- und Mundkorrektur“, jeweils in einem eigenen Rahmen (Augentiefe anfangs zugeklappt).
+- Der Regler „Gesamte Augentiefe“ zeigt Änderungen schon beim Ziehen.
+- Behoben: Bei einfacher Normalenanpassung um 80% blieb in der Kinnmitte oft ein Schatten (die Korrektur ist nur in der Kinnmitte stärker).
+- Wird der Ausdrucksbogen während Wiedergabe oder Empfang geöffnet, entsteht er mit einem frontalen Gesicht ohne Kopf-, Augen- und Körperbewegung.
+- Das Fenster des Ausdrucksbogens ist breiter.
+
+### Sonstiges
+
+- „Jetzt prüfen“ in den App-Einstellungen zeigt das Ergebnis (etwa „Dies ist die neueste Version“) neben der Schaltfläche.
+- „Für diese Version nicht mehr erinnern“ im Update-Hinweis ist eine größere Schaltfläche.
+- Behoben: Aufklapplisten in den App-Einstellungen zogen sich über die ganze Bildschirmbreite.
+
+## v0.3.2 (2026/12/02)
+
+### Augentiefe
+
+- In VRoid Studio in Ausdrücken eingestellte Augentiefe erscheint als Wert des BlendShapes „Augentiefe“ (das Aussehen ändert sich nicht). Sie lässt sich je Ausdruck anpassen und wird beim Übernehmen mitkopiert.
+- Der Look erhält „Gesamte Augentiefe“ (in jedem Ausdruck gleich weit nach hinten) und „Augentiefe je Ausdruck auf 0 setzen“. → [Look](./guide/look)
+
+### Spezialausdrücke, BlendShapes
+
+- Neue Spezialausdrücke „Zugekniffene Augen (><)“, „Starrer Blick“ und „Halbgeschlossener Blick“ (Probe; insgesamt 13 Spezialausdrücke).
+- Beim Öffnen eines VRoid-Modells kommt der Hilfs-BlendShape „Augenlinien ausblenden (Wimpern, Lidstrich)“ hinzu (von den obigen Spezialausdrücken genutzt).
+- BlendShape-Zahlenfelder akzeptieren -1000 bis 1000% (negative Werte und Werte über 100% werden beim VRM-Export in die Formen eingebacken).
+- Bei „Nur gleiche Kategorie“ wird, solange ein Grundausdruck wie Freude oder Ärger gewählt ist, nach der Kategorie des zuletzt berührten BlendShapes gefiltert.
+
+### Verbesserungen und Fehlerbehebungen
+
+- Der Hinweis auf eine neue Version erscheint beim Start in der Bildschirmmitte.
+- In Bestätigungsdialogen steht die Aktionsschaltfläche immer links, Abbrechen / Zurück / Später rechts.
+- Spezialeffekte liegen wieder im Gesichtsmesh, damit die BlendShape-Liste in VRM Posing Desktop u. Ä. nicht stark anwächst.
+- Behoben: „Overdrive_…“-Einträge vermehrten sich in der BlendShape-Liste mit jedem Export.
+- Verständlichere Erklärung, wenn bei in Unity u. Ä. bearbeiteten Modellen „Materialien fehlen“ erscheint.
+- Einige Texte im Ladebildschirm geändert.
+- Behoben: Die Modellansicht wurde nach der Qualitätsprüfung schwarz.
+- Behoben: Bei Modellen mit runden Wangen franste der untere Teil der Schluchztränen aus.
+- Behoben: Für Modelle aus VRoid Studio von etwa 2021 ließen sich keine Perfect-Sync-Ausdrücke erstellen.
+
+## v0.3.1 (2026/11/28)
+
+### Spezialeffekte
+
+- Neu „Eigenes Bild verwenden“: Bilder der Spezialeffekte ersetzen und eigene Zeichnungen als neue Effekte hinzufügen (mit exportierbarer Ausrichtungstextur).
+- Selbst gezeichnete Hautbilder werden automatisch auch auf die Lider (Lidstrichbereich) gelegt.
+- Bilder der Spezialeffekte werden im VRM und in Ihren Arbeitsdaten gespeichert und kehren beim erneuten Öffnen zurück.
+- „Blass“ färbt jetzt auch Lider, Wimpern, Lidstrich und Brauen blaugrau. Ungefärbte Stellen und Kanten an den Lidern behoben.
+- Behoben: Gestaute Tränen am inneren Augenwinkel wurden gezackt.
+- Lassen sich Spezialeffekte nicht hinzufügen, erscheint ein Dialog (Abbrechen / Zurück zum Ladebildschirm).
+- Behoben: Das Gesicht eines VRM mit Spezialeffekten wurde in Blender (VRM-Add-on) schwarz.
+- Behoben: VRMs mit Spezialausdrücken ließen sich in VRM Posing Desktop u. Ä. (VRM-1.0-Laden von UniVRM) nicht laden.
+- Behoben: In exportierten VRMs fehlten die Formen von Spezialausdrücken (etwa Vorfreude), sodass der Mund geschlossen blieb.
+- Behoben: Ein Spezialausdruck (tränende Augen) erschien direkt nach dem Erstellen als „Bearbeitet“.
+
+### Ausdrücke erstellen und anpassen
+
+- Neuer BlendShape „ω-Mund (Katzenmund)“.
+- BlendShape-Zeilen erhalten eine ↩-Schaltfläche zum Zurücksetzen dieses Eintrags und einen Hinweis zu Strg+Klick.
+- Beim Umschalten des Ausdruckstyps mit L/R synchron wechselt auch die andere Seite.
+- Aus Einstellungsdaten geladene Ausdrücke erscheinen blau (bearbeitet).
+- Behoben: Beim Öffnen gespeicherter Daten über „Fortsetzen“ fielen Spezialausdrücke und angepasste Ausdrücke auf ihre Erstellungswerte zurück.
+- „Verformungsmuster“ heißt überall „Ausdruckstyp“ (Bildschirm „Ausdrücke laden“, Vergleichsmenü, Vergleichsansicht).
+
+### Look
+
+- Behoben: Linien kehrten nach „Mundkontur abschwächen“ auf 0% oder „Korrektur zurücksetzen“ nicht zurück.
+- Die Einträge der Mundkorrektur heißen jetzt „Mundkontur abschwächen (Maskenstärke)“ und „Breite / Höhe / vertikale Position des Maskenbereichs“, dazu kam „Maskenbereich hervorheben“.
+
+### Ausdrucksbogen
+
+- Der Turnaround kann A-Pose oder T-Pose nutzen, und die Ansichten (vorn, links, rechts, hinten) sind wählbar.
+- Die Turnaround-Einträge sind gruppiert und ausgegraut, bis „Turnaround hinzufügen“ an ist.
+- Unpassende Felder sind ausgegraut, wenn kein Rahmen gewählt ist oder „Alles auf einer Seite“ aktiv ist.
+- Listen wie „Rahmen“ werden am unteren Bildschirmrand nicht mehr abgeschnitten.
+- Der Standardtitel folgt der Spracheinstellung.
+- Zoom ist jetzt ein Zahlenfeld. Eingabefelder in Dialogen haben dieselbe Textgröße und Höhe wie der Rest.
+
+### Sonstiges
+
+- Bei allgemeinen VRMs zeigt der Erstellen-Bildschirm einen Hinweis, wenn kein Iris-Material gefunden wird.
+- „材質“ heißt überall „マテリアル“ (Material).
+- Im Ladebildschirm heißt „Exportierte Einstellungsdatei“ jetzt „Einstellungsdaten laden“, beim Speichern „Ausdrucksdaten exportieren“ jetzt „Einstellungsdaten exportieren“.
+- Erklärungen der geführten Touren ergänzt und überarbeitet (Mundkorrektur, Strg+Klick, Vergleichsmenü u. a.).
+
+## v0.3.0 (2026/11/27)
+
+- Die App heißt jetzt „PerfectSync PreStar“. Starten mit „PerfectSync PreStar.exe“; die App selbst liegt in app-files.
+- Tränen sind etwas größer und auffälliger (auf dem Unterlid gestaute Tränen kamen hinzu).
+- Nicht-VRoid-VRMs können Spezialeffekte erhalten, sobald Gesichtshaut- und Iris-Material gewählt sind (experimentell).
+- Rechtsklick auf ein zuletzt verwendetes Modell: „Im Explorer anzeigen“, „Umbenennen“, „Aus dem Verlauf löschen“. Ein nicht mehr auffindbares VRM lässt sich öffnen, indem Sie den neuen Ort angeben.
+- Behoben: Von manchen Werkzeugen exportierte VRMs ließen sich mit „Ungültige GLB-Chunk-Länge“ nicht öffnen.
+- Ausdrucksbogen: Fotorahmen zeigen das Foto größer. Einstellungsgruppen sind von Anfang an geöffnet.
+- Einstellungsdateien für einen einzelnen Ausdruck haben die Endung `.psclip` (eine ganze Figur `.psprofile`).
+- Ein erneuter Start bei geöffneter App zeigt die Bestätigung „Bereits geöffnet“.
