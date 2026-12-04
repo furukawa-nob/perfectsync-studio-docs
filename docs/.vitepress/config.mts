@@ -58,9 +58,9 @@ export default defineConfig({
   description: 'VRM モデルにパーフェクトシンクの表情を作るアプリ「PerfectSync PreStar」の使い方',
   cleanUrls: false,
   lastUpdated: true,
-  head: [['link', {rel: 'icon', href: `${base}logo.png`}]],
+  head: [['link', {rel: 'icon', href: `${base}logo-eye.png`}]],
   themeConfig: {
-    logo: '/logo.png',
+    logo: '/logo-eye.png',
     nav: [
       {text: 'ガイド', link: '/guide/first'},
       {text: 'よくある質問', link: '/faq'},
