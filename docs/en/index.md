@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Latest: v0.3.12 (2026/12/04)"
+      text: "Latest: v0.3.19 (2026/12/05)"
       link: /en/changelog
     - theme: alt
       text: How-to videos on YouTube (coming soon)
@@ -62,6 +62,36 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Latest updates
+
+**v0.3.19 (2026/12/05)**
+
+- Webcam wrist fixed; new Jito preset
+
+**v0.3.18 (2026/12/05)**
+
+- No more firewall question at start
+
+**v0.3.17 (2026/12/05)**
+
+- Webcam: "Show tracking as lines"
+
+**v0.3.16 (2026/12/04)**
+
+- The iFacialMocap / VMC panel opens in a window of its own
+
+**v0.3.15 (2026/12/04)**
+
+- Webcam moves like a mirror; new "Calibrate"
+- Motion data list with icon buttons
+
+**v0.3.14 (2026/12/04)**
+
+- Fixed the basic tour's step 1
+
+**v0.3.13 (2026/12/04)**
+
+- The top bar shows numbered steps: "1 Load › 2 Create › 3 Adjust"
+- The iFacialMocap / VMC panel can become a separate window
 
 **v0.3.12 (2026/12/04)**
 

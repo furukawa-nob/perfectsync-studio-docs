@@ -2,6 +2,49 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
+## v0.3.19 (2026/12/05)
+
+- Behoben: Mit der Webcam drehte sich das Handgelenk falsch.
+- Das Fenster iFacialMocap / VMC hat jetzt eine feste Größe (die Höhe folgt dem Inhalt).
+- Behoben: Die Lampe der Schaltfläche in der oberen Leiste leuchtete nicht, wenn das Panel ein eigenes Fenster war.
+- Die Vorlage „Jito“ (halb geschlossene Augen) hat jetzt Brauen, ein leichtes Lächeln und Erröten.
+- Behoben: Nach dem erneuten Öffnen einer exportierten VRM fehlten die Anzeigenamen der Spezialausdrücke (Erröten, Herzaugen …) in der Liste.
+
+## v0.3.18 (2026/12/05)
+
+- Behoben: Die Windows-Firewall fragte bei jedem Start der App nach.
+
+## v0.3.17 (2026/12/05)
+
+- Neu für die Webcam: „Tracking als Linien zeigen“ – gelesenes Gesicht und Hände als Linien (das Kamerabild wird nicht gezeigt). → [Von der Webcam empfangen](./guide/mocap#webcam)
+- „Kalibrieren“ nimmt jetzt auch das jetzige Gesicht als neutrales Gesicht.
+- Die Höhe des Fensters iFacialMocap / VMC folgt dem Inhalt.
+
+## v0.3.16 (2026/12/04)
+
+- „iFacialMocap / VMC“ in der oberen Leiste öffnet das Panel jetzt gleich in einem eigenen Fenster, immer nahe der oberen rechten Ecke des App-Fensters. Die Schaltfläche „eigenes Fenster“ im Panel entfällt. → [iFacialMocap / VMC](./guide/mocap)
+- Behoben: In einem kleinen Fenster ragte das Panel manchmal über den Rand.
+
+## v0.3.15 (2026/12/04)
+
+- Die Webcam bewegt das Modell jetzt wie ein Spiegelbild: Kopfrichtung, Hände und links/rechts in Ausdrücken (Zwinkern usw.). → [Von der Webcam empfangen](./guide/mocap#webcam)
+- Neue Schaltfläche „Kalibrieren“ für die Webcam: macht die jetzige Kopfrichtung zur Geradeausrichtung.
+- Mit der Webcam wirkt „Körper leicht mitbewegen“ jetzt auch zusammen mit „Körperpose übernehmen“.
+- Der Dialog „Datenliste“ heißt jetzt „Bewegungsdatenliste“: Klick auf eine Karte lädt sie; Umbenennen, Exportieren und Löschen sind Symbole.
+- In der BlendShape-Liste zeigen Zeilen wie Overdrive_88_150 das ursprüngliche BlendShape und den Faktor (z. B. mouthFrownLeft ×150%).
+
+## v0.3.14 (2026/12/04)
+
+- Behoben: Die Karte in Schritt 1 der Grundtour verdeckte die Schaltfläche „Andere VRM laden“.
+
+## v0.3.13 (2026/12/04)
+
+- „Laden · Erstellen · Anpassen“ in der oberen Leiste sind jetzt nummerierte Schritte: „1 Laden › 2 Erstellen › 3 Anpassen“. Der aktuelle Schritt ist blau, erledigte sind grün.
+- Das Panel iFacialMocap / VMC kann ein eigenes Fenster werden (Schaltfläche oben rechts) und außerhalb des App-Fensters liegen. → [iFacialMocap und VMC](./guide/mocap)
+- Flackern beim Wechsel der Quelle behoben.
+- In der Datenliste tragen Webcam-Aufnahmen den Chip „WebCam“.
+- Im Look-Bereich lassen sich „Look“, „Normalen- und Mundkorrektur“, „Schatten prüfen“ und „Einfache Normalenanpassung“ mit ▼ einklappen; „Mundkontur“ liegt jetzt in der einfachen Normalenanpassung.
+
 ## v0.3.12 (2026/12/04)
 
 - Neue Quelle „Webcam“ im Panel iFacialMocap / VMC (Probe): liest Ausdrücke (alle 52) und Kopfrichtung von der PC-Webcam. → [Von der Webcam empfangen](./guide/mocap#webcam)

@@ -2,6 +2,49 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v0.3.19 (2026/12/05)
+
+- Fixed the wrist turning the wrong way with the webcam.
+- The iFacialMocap / VMC window now has a fixed size (its height follows the contents).
+- Fixed the lamp on the top-bar button not lighting while the panel is in its own window.
+- The Jito (half-closed eyes) preset now has brows, a slight smile and a blush.
+- Fixed the display names of special expressions (Blush, Heart eyes…) missing from the list after reopening an exported VRM.
+
+## v0.3.18 (2026/12/05)
+
+- Fixed Windows Firewall asking at every start of the app.
+
+## v0.3.17 (2026/12/05)
+
+- New "Show tracking as lines" for the webcam: the face and hands that were read, drawn as lines (the camera image is not shown). → [Receiving from the webcam](./guide/mocap#webcam)
+- "Calibrate" now also takes the current face as the neutral face.
+- The iFacialMocap / VMC window's height now follows its contents.
+
+## v0.3.16 (2026/12/04)
+
+- Pressing "iFacialMocap / VMC" in the top bar now opens the panel in a window of its own, always near the top right of the app's window. The "separate window" button inside the panel is gone. → [iFacialMocap / VMC](./guide/mocap)
+- Fixed the panel sometimes reaching past the edge of a small window.
+
+## v0.3.15 (2026/12/04)
+
+- The webcam now moves the model like a mirror image: head direction, hands and left/right expressions (winks and so on). → [Receiving from the webcam](./guide/mocap#webcam)
+- New "Calibrate" button for the webcam: makes the current head direction straight ahead.
+- With the webcam, "Move the body a little" now works together with "Apply body pose".
+- The "Data list" dialog is now the "Motion data list": click a card to load it; rename, export and delete are icon buttons.
+- In the BlendShape list, rows such as Overdrive_88_150 show the original BlendShape and the factor (e.g. mouthFrownLeft ×150%).
+
+## v0.3.14 (2026/12/04)
+
+- Fixed the basic tour's step 1 card covering the "Load another VRM" button.
+
+## v0.3.13 (2026/12/04)
+
+- The top bar's Load · Create · Adjust are now numbered steps: "1 Load › 2 Create › 3 Adjust". The current step is blue; finished ones are green.
+- The iFacialMocap / VMC panel can become a separate window (button at its top right) and go outside the app's window. → [iFacialMocap & VMC](./guide/mocap)
+- Fixed the screen flickering when switching the source.
+- In the data list, recordings from the webcam get the chip "WebCam".
+- In the Look panel, "Look", "Normal and mouth corrections", "Shading check" and "Easy normal adjustment" fold with ▼; "Mouth outline" now sits inside Easy normal adjustment.
+
 ## v0.3.12 (2026/12/04)
 
 - New source "Webcam" in the iFacialMocap / VMC panel (trial): reads expressions (all 52) and the head's direction from the PC's webcam. → [Receiving from the webcam](./guide/mocap#webcam)

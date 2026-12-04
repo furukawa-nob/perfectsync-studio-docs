@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Neueste: v0.3.12 (2026/12/04)"
+      text: "Neueste: v0.3.19 (2026/12/05)"
       link: /de/changelog
     - theme: alt
       text: Videoanleitungen auf YouTube (in Arbeit)
@@ -62,6 +62,36 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Neueste Änderungen
+
+**v0.3.19 (2026/12/05)**
+
+- Webcam-Handgelenk behoben; neue Jito-Vorlage
+
+**v0.3.18 (2026/12/05)**
+
+- Keine Firewall-Frage mehr beim Start
+
+**v0.3.17 (2026/12/05)**
+
+- Webcam: „Tracking als Linien zeigen“
+
+**v0.3.16 (2026/12/04)**
+
+- Das Panel iFacialMocap / VMC öffnet sich in einem eigenen Fenster
+
+**v0.3.15 (2026/12/04)**
+
+- Webcam als Spiegelbild; neu „Kalibrieren“
+- Bewegungsdatenliste mit Symbolen
+
+**v0.3.14 (2026/12/04)**
+
+- Schritt 1 der Grundtour behoben
+
+**v0.3.13 (2026/12/04)**
+
+- Die obere Leiste zeigt nummerierte Schritte: „1 Laden › 2 Erstellen › 3 Anpassen“
+- Das Panel iFacialMocap / VMC kann ein eigenes Fenster werden
 
 **v0.3.12 (2026/12/04)**
 

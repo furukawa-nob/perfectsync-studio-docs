@@ -4,12 +4,13 @@ Empfangen Sie Bewegungen aus der iPhone-App „iFacialMocap“ oder aus anderen 
 
 ## Panel öffnen
 
-Drücken Sie **iFacialMocap / VMC** in der oberen Leiste. Oben Empfang und Aufnahme, unten VMC senden.
+Drücken Sie **iFacialMocap / VMC** in der oberen Leiste; das Panel öffnet sich in einem eigenen Fenster. Oben Empfang und Aufnahme, unten VMC senden.
 
 ![Das Panel iFacialMocap / VMC](/images/mocap-panel.webp)
 
 - Lampe der Schaltfläche: grün beim Empfangen, rot beim Senden per VMC, abwechselnd grün und rot blinkend bei beidem.
-- Ziehen Sie das Panel an einer Stelle, die keine Bedienelement ist (etwa am Griff oben), an den gewünschten Ort.
+- Das Fenster öffnet sich immer nahe der oberen rechten Ecke des App-Fensters und kann auch außerhalb der App liegen.
+- Zum Schließen erneut **iFacialMocap / VMC** drücken oder das Fenster schließen.
 - Bei geöffnetem Panel können Sie im Anpassen-Bildschirm weiterarbeiten.
 
 ## Von iFacialMocap empfangen
@@ -21,8 +22,9 @@ Drücken Sie **iFacialMocap / VMC** in der oberen Leiste. Oben Empfang und Aufna
 5. Drücken Sie **Ausdrücke testen**, um zu empfangen. Mit **Test beenden** stoppen.
 
 - **iPhone-IP (optional)**: wenn eingetragen, werden nur Daten von diesem iPhone angenommen. Meist kann das Feld leer bleiben.
+- Beim ersten Empfang einer neuen Version kann die Windows-Firewall nachfragen. Erlauben Sie **private Netzwerke**.
 - **Kopfbewegung übernehmen**: bewegt auch die Kopfrichtung.
-- **Körper leicht mitbewegen**: der Körper folgt dem Kopf ein wenig (er dreht sich etwas mit und neigt sich etwas zur anderen Seite, wenn der Kopf sich neigt). Die Stärke stellt der Regler ein. Kommt eine Körperpose per VMC, wird diese verwendet.
+- **Körper leicht mitbewegen**: der Körper folgt dem Kopf ein wenig (er dreht sich etwas mit und neigt sich etwas zur anderen Seite, wenn der Kopf sich neigt). Die Stärke stellt der Regler ein. Kommt per VMC eine Ganzkörperpose (mit Wirbelsäule), wird diese verwendet; mit Händen und Armen der Webcam funktioniert es zusammen.
 
 ::: warning Der Port wird von einer anderen App verwendet
 Erscheint eine rote Warnung, schließen Sie die App, die den Port nutzt (VSeeFace, Warudo usw.), oder ändern Sie den Empfangsport.
@@ -50,6 +52,9 @@ Auch ohne iPhone kann die Webcam des PCs Ausdrücke und Kopfrichtung lesen. Sie 
 
 - Ist Ihr Gesicht im Bild, läuft der Empfang; sonst erscheint, dass kein Gesicht gefunden wurde.
 - Schalten Sie **Körperpose übernehmen** ein, um auch Hände und Arme (mit Handgelenken und Fingern) zu lesen. Ist eine Hand nicht im Bild, bleibt der Arm unten.
+- Das Modell bewegt sich wie ein Spiegelbild: Drehen Sie sich nach rechts, dreht es sich zur rechten Bildschirmseite; heben Sie die linke Hand, hebt es die rechte (auf derselben Bildschirmseite). Links und rechts in Ausdrücken (Zwinkern usw.) ebenso.
+- **Kalibrieren** (rechts neben **Test beenden**) macht die jetzige Kopfrichtung zur Geradeausrichtung und das jetzige Gesicht zum neutralen Gesicht. Schauen Sie dabei mit neutralem Gesicht in die Kamera. Nur während des Empfangs von der Webcam drückbar.
+- Mit **Tracking als Linien zeigen** sehen Sie das gelesene Gesicht und die Hände als Linien. Das Kamerabild wird nicht gezeigt.
 - Aufnahme, Wiedergabe, Export und VMC senden funktionieren wie bei iFacialMocap.
 
 ::: details Mehr Details
@@ -74,22 +79,22 @@ VMC senden ist eine Funktion der Vollversion.
 
 ## Aufnehmen und abspielen
 
-- **Aufnehmen**: nimmt die eingehende Bewegung bis zu 60 Sekunden auf und speichert sie in der Datenliste. Erneut drücken zum Stoppen.
+- **Aufnehmen**: nimmt die eingehende Bewegung bis zu 60 Sekunden auf und speichert sie in der Bewegungsdatenliste. Erneut drücken zum Stoppen.
 - **Abspielen** / **Pause**: spielt Aufgenommenes (oder Importiertes) ab. **Endlos abspielen** wiederholt.
 - **Importieren**: importiert eine `.psmotion`-Datei.
 - **Exportieren**: exportiert die aktuelle Aufnahme in eine Datei. → [Exportformate](#export-formats)
 
 Aufgenommen werden Bewegungsdaten, kein Video. Mit einem anderen Modell aufgenommene Daten lassen sich auch am aktuellen Modell abspielen. Ist bei VMC „Körperpose übernehmen“ an, wird auch die Körperbewegung aufgenommen.
 
-## Datenliste
+## Bewegungsdatenliste
 
-Drücken Sie **Datenliste** im Panel, um die gespeicherten Aufnahmen zu sehen.
+Drücken Sie **Datenliste** im Panel; die „Bewegungsdatenliste“ mit den gespeicherten Aufnahmen öffnet sich.
 
-![Datenliste](/images/recordings-list.webp)
+![Bewegungsdatenliste](/images/recordings-list.webp)
 
 - Vorschaubilder zeigen das aktuelle Modell. Die Quelle (iFacialMocap / VMC) steht oben links.
-- Über die Schaltfläche auf der Karte laden Sie eine Aufnahme zum Abspielen.
-- Sie können **Umbenennen**, **In Datei exportieren** und **Löschen**.
+- Ein Klick auf eine Karte lädt die Aufnahme und spielt sie ab.
+- Die Symbole unten rechts auf der Karte: **Umbenennen** (Stift), **In Datei exportieren** (Pfeil nach oben) und **Löschen** (Papierkorb).
 - Mit **Auswählen** markieren Sie mehrere und exportieren oder löschen sie gemeinsam.
 
 <figure>

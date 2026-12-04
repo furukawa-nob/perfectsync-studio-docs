@@ -4,12 +4,13 @@ Receive motion from the iPhone app "iFacialMocap" or from other apps over VMC Pr
 
 ## Opening the panel
 
-Press **iFacialMocap / VMC** in the top bar to open the panel. Receiving and recording are at the top, VMC output at the bottom.
+Press **iFacialMocap / VMC** in the top bar to open the panel in a window of its own. Receiving and recording are at the top, VMC output at the bottom.
 
 ![The iFacialMocap / VMC panel](/images/mocap-panel.webp)
 
 - The button's lamp: green while receiving, red while sending over VMC, and blinking green and red when doing both.
-- Drag the panel by anything that is not a control, such as the grip at the top, to move it where you like.
+- The window always opens near the top right of the app's window, and can be moved outside it.
+- Press **iFacialMocap / VMC** again, or close the window, to close it.
 - You can keep working on the Adjust screen with the panel open.
 
 ## Receiving from iFacialMocap
@@ -21,8 +22,9 @@ Press **iFacialMocap / VMC** in the top bar to open the panel. Receiving and rec
 5. Press **Test expressions** to start receiving. Press **Stop test** to stop.
 
 - **iPhone IP (optional)**: if entered, data is accepted only from that iPhone. Usually you can leave it empty.
+- The first time a new version receives, Windows Firewall may ask about it. Allow **private networks**.
 - **Apply head motion**: moves the head's direction too.
-- **Move the body a little**: the body follows the head slightly (it turns a little the same way when the head turns, and leans a little the other way when the head tilts). Change the strength with the slider. A body pose received over VMC is used instead when present.
+- **Move the body a little**: the body follows the head slightly (it turns a little the same way when the head turns, and leans a little the other way when the head tilts). Change the strength with the slider. A full-body pose (spine included) received over VMC is used instead when present; it works together with the webcam's hands and arms.
 
 ::: warning The port is used by another app
 If a red warning appears, close the app using that port (VSeeFace, Warudo, etc.) or change the receive port.
@@ -50,6 +52,9 @@ Even without an iPhone, the PC's webcam can read expressions and the head's dire
 
 - When your face is in view the status says "receiving"; otherwise it says that no face is found.
 - Turn on **Apply body pose** to read the hands and arms too (wrists and fingers included). Arms rest at the sides while a hand is out of view.
+- The model moves like a mirror image: turn right and it turns to the right of the screen; raise your left hand and it raises its right hand (on the same side of the screen). Left and right in expressions (winks and so on) follow the same rule.
+- Press **Calibrate** (right of **Stop test**) to make the current head direction straight ahead and the current face the neutral face. Face the camera with a neutral face when you press it. It can be pressed only while receiving from the webcam.
+- Turn on **Show tracking as lines** to see the face and hands that were read, drawn as lines. The camera image is not shown.
 - Recording, playback, export and VMC output work as with iFacialMocap.
 
 ::: details More details
@@ -74,22 +79,22 @@ VMC output is a feature of the full version.
 
 ## Recording and playback
 
-- **Record**: records the incoming motion for up to 60 seconds and saves it to the data list. Press again to stop.
+- **Record**: records the incoming motion for up to 60 seconds and saves it to the motion data list. Press again to stop.
 - **Play** / **Pause**: plays back what you recorded (or imported). **Loop playback** repeats it.
 - **Import**: imports a `.psmotion` file.
 - **Export**: exports the current recording to a file. → [Export formats](#export-formats)
 
 What is recorded is motion data, not a video. Data recorded with another model plays on the current model too. With "Apply body pose" on for VMC, body motion is recorded as well.
 
-## Data list
+## Motion data list
 
-Press **Data list** in the panel to see your saved recordings.
+Press **Data list** in the panel to open the "Motion data list" with your saved recordings.
 
-![Data list](/images/recordings-list.webp)
+![Motion data list](/images/recordings-list.webp)
 
 - Thumbnails use the current model. The source (iFacialMocap / VMC) is shown at the top left.
-- Load a recording for playback with the button on its card.
-- You can **Rename**, **Export to file** and **Delete**.
+- Click a card to load that recording and play it.
+- The icons at the card's bottom right **Rename** (pencil), **Export to file** (arrow up) and **Delete** (bin).
 - With **Select** you can pick several and export or delete them together.
 
 <figure>
