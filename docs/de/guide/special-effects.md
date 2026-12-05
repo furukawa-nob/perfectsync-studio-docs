@@ -22,7 +22,7 @@ Je nach Aufbau des Modells geht es nicht. Bei Nicht-VRoid-Modellen hilft es manc
 
 ## Beispielausdrücke
 
-13 Ausdrücke kommen unter „Custom“ hinzu. Verwenden Sie sie so oder passen Sie sie an.
+12 Ausdrücke kommen unter „Custom“ hinzu. Verwenden Sie sie so oder passen Sie sie an.
 
 | Ausdruck | Bedeutung |
 |---|---|
@@ -36,7 +36,6 @@ Je nach Aufbau des Modells geht es nicht. Bei Nicht-VRoid-Modellen hilft es manc
 | PSFX_DullEyes | Leblose Augen |
 | PSFX_Namida | Tränende Augen |
 | PSFX_Goukyuu | Schluchzen |
-| PSFX_Pokan | Starrer Blick (Probe) |
 | PSFX_Jito | Halbgeschlossener Blick (Probe) |
 | PSFX_Kyu | Zugekniffene Augen (><) (Probe) |
 
@@ -55,7 +54,7 @@ Sie stehen unter „Spezialeffekte“ in der BlendShape-Liste und lassen sich mi
 - Augensterne, große Augensterne, Herzaugen, Spiralaugen
 - Flache Augen, blasse Augen, leblose Augen
 - Blasser Schatten, Schweiß, Tränen, Schluchztränen
-- Zugekniffene Augen (><), starrer Blick, halbgeschlossener Blick
+- Zugekniffene Augen (><), halbgeschlossener Blick
 
 ## Eigene Bilder verwenden
 

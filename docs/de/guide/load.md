@@ -19,7 +19,7 @@ Nach dem Laden werden Version, Anzahl der Ausdrücke, Anzahl der bereits eingeri
 
 Sie können die Ausdrücke unverändert lassen und nur Spezialeffekte wie Erröten oder Tränen hinzufügen.
 
-- **Hinzufügen**: fügt die Spezialeffekt-Regler und 13 Beispielausdrücke hinzu. → [Spezialeffekte](./special-effects)
+- **Hinzufügen**: fügt die Spezialeffekt-Regler und 12 Beispielausdrücke hinzu. → [Spezialeffekte](./special-effects)
 - **Nicht hinzufügen**: weiter wie bisher.
 
 Bei Nicht-VRoid-Modellen fügen Sie sie über „Erstellen“ im Anpassen-Bildschirm hinzu.

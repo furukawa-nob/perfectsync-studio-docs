@@ -2,6 +2,86 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v1.0.0 (2026/12/05)
+
+- Full version v1.0.0. Some labels changed.
+
+## v0.4.10 (2026/12/05)
+
+- Less flicker in the webcam gaze.
+- VMC output now sends every bone and the hips position as well as the expression, so an avatar in Warudo and similar apps no longer stands in a T-pose sunk into the floor. → [Sending over VMC](./guide/mocap#vmc-send)
+
+## v0.4.9 (2026/12/05)
+
+- The gaze from iFacialMocap and the webcam now turns the eyes (the eye bones), within the Look's eye range. The preview's "Look at camera" takes priority when on.
+- The Look button's frame lights up while the Look is open.
+
+## v0.4.8 (2026/12/05)
+
+- Fixed the head's up/down and tilt being reversed on VRM 1.0 models.
+- Head motion and the webcam's face and hands follow more quickly.
+- The **Look** button now stands on its own left of iFacialMocap / VMC (edit screen only). → [Look](./guide/look)
+- The iFacialMocap / VMC panel stays at the top of the right side bar, also while the Look is open.
+
+## v0.4.7 (2026/12/05)
+
+- Models made with the VRoid Studio beta (0.x) are recognized and shown as such. The 52 expressions cannot be made automatically, but the model's own shapes can be used. → [Support by model](./guide/first)
+- Fixed a wrong note that special effects were unavailable for non-VRoid VRM 1.0 models.
+- The iFacialMocap / VMC panel and the Look panel get a light tint each.
+
+## v0.4.6 (2026/12/05)
+
+- The closing dialog now offers "Save and quit", "Quit without saving" and "Cancel".
+- The guided tour follows the current screens.
+
+## v0.4.5 (2026/12/05)
+
+- The iFacialMocap / VMC panel in the right side bar shows everything without scrolling, and slides open and shut.
+
+## v0.4.4 (2026/12/05)
+
+- On the edit screen the iFacialMocap / VMC panel opens at the top of the right side bar (no separate window any more).
+- The gaze BlendShapes (eyeLook) move twice as far (for newly made expressions).
+- The special expression Pokan (blank eyes) is no longer added to new expressions (models that have it keep it).
+
+## v0.4.3 (2026/12/05)
+
+- When hand and arm poses are received, "Move the body a little" no longer turns the arms.
+- With iFacialMocap and the webcam together, the webcam's state is shown.
+
+## v0.4.2 (2026/12/05)
+
+- Webcam: the back of the hand can face the camera.
+- iFacialMocap and the webcam can be used together (prototype): face and head from iFacialMocap, hands and arms from the webcam. → [Receiving from the webcam](./guide/mocap#webcam)
+
+## v0.4.1 (2026/12/05)
+
+- Webcam: fixed the hand's direction with the back of the hand to the camera and with the thumb folded (peace sign).
+
+## v0.4.0 (2026/12/05)
+
+- The Jito (half-closed eyes) shape was remade; its preset now has brows, a slight smile and a blush.
+- VRoid models edited in Unity and the like can use the VRoid features (mouth outline, eye depth, special effects…) with "Adjust the current expressions".
+- Fixed received expressions and head motion stopping during the hidden effects.
+
+## v0.3.23 (2026/12/05)
+
+- Webcam: fixed the arms crossing when only one hand is in view.
+- Webcam: the hands keep being tracked for 3 seconds while the face is hidden.
+
+## v0.3.22 (2026/12/05)
+
+- Fixed the iFacialMocap / VMC window sometimes filling the screen.
+
+## v0.3.21 (2026/12/05)
+
+- Webcam hands: fixed fingers not straightening, the thumb bending the wrong way and tracking stopping in front of the face.
+- Webcam hands: how near the hand is is estimated from its size in the image.
+
+## v0.3.20 (2026/12/05)
+
+- The cards under "Continue with a recent model" now fill the row to the right edge.
+
 ## v0.3.19 (2026/12/05)
 
 - Fixed the wrist turning the wrong way with the webcam.

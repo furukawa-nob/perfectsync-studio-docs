@@ -4,14 +4,14 @@ Receive motion from the iPhone app "iFacialMocap" or from other apps over VMC Pr
 
 ## Opening the panel
 
-Press **iFacialMocap / VMC** in the top bar to open the panel in a window of its own. Receiving and recording are at the top, VMC output at the bottom.
+On the edit screen, press **iFacialMocap / VMC** in the top bar to open the panel at the top of the right side bar (on other screens it opens just below the button). Receiving and recording are at the top, VMC output at the bottom.
 
 ![The iFacialMocap / VMC panel](/images/mocap-panel.webp)
 
 - The button's lamp: green while receiving, red while sending over VMC, and blinking green and red when doing both.
-- The window always opens near the top right of the app's window, and can be moved outside it.
-- Press **iFacialMocap / VMC** again, or close the window, to close it.
-- You can keep working on the Adjust screen with the panel open.
+- The BlendShape list continues below the panel. The panel stays at the top also while the Look is open.
+- Press **iFacialMocap / VMC** again to close it.
+- You can keep working on the edit screen with the panel open.
 
 ## Receiving from iFacialMocap
 
@@ -25,6 +25,8 @@ Press **iFacialMocap / VMC** in the top bar to open the panel in a window of its
 - The first time a new version receives, Windows Firewall may ask about it. Allow **private networks**.
 - **Apply head motion**: moves the head's direction too.
 - **Move the body a little**: the body follows the head slightly (it turns a little the same way when the head turns, and leans a little the other way when the head tilts). Change the strength with the slider. A full-body pose (spine included) received over VMC is used instead when present; it works together with the webcam's hands and arms.
+- **Gaze**: the received gaze turns the model's eyes (the eye bones), within the Look's eye range. The preview's "Look at camera" takes priority when on.
+- **With the webcam (prototype)**: with iFacialMocap as the source, turn on **Apply body pose** to take face and head from iFacialMocap and hands and arms from the webcam. Keep your face in the webcam's view too.
 
 ::: warning The port is used by another app
 If a red warning appears, close the app using that port (VSeeFace, Warudo, etc.) or change the receive port.
@@ -33,7 +35,7 @@ If a red warning appears, close the app using that port (VSeeFace, Warudo, etc.)
 ## Receiving over VMC {#vmc-receive}
 
 1. In the sending app, set the destination to this PC (`127.0.0.1` if it is the same PC).
-2. Choose **VMC Protocol** as the source and match the receive port to the sending app.
+2. Choose **VMC** as the source and match the receive port to the sending app.
 3. Press **Test expressions**.
 
 The expressions (Perfect Sync) and the head and eye directions are received. Turn on **Apply body pose** to move the arms, hands and legs too.
@@ -60,7 +62,7 @@ Even without an iPhone, the PC's webcam can read expressions and the head's dire
 ::: details More details
 - The image never leaves the PC; it is read inside the app.
 - It uses Google's MediaPipe (Apache-2.0).
-- One camera cannot see depth, so the hands are placed at a fixed distance in front of the body.
+- How near the hand is is estimated from its size in the image.
 - If the camera cannot be used, check in Windows Settings (Privacy & security → Camera) that desktop apps may use it.
 :::
 
@@ -72,6 +74,12 @@ Send the current expression over VMC Protocol to another app, to see how it look
 2. Press **Start sending**. Press it again to stop.
 
 The lamp turns red while sending. Motion you receive and recordings you play back are sent along as well.
+
+So that the avatar moves in the receiving app (Warudo and the like), every bone and the hips position are sent along with the expression (as VSeeFace does). Without hand tracking the arms are sent in the same T-pose as the preview.
+
+::: tip If the expression does not move in the receiving app
+In Warudo, match the received expression names to the model's expressions under "BlendShapes mapping" of the VMC receiver.
+:::
 
 ::: info Trial
 VMC output is a feature of the full version.

@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Neueste: v0.3.19 (2026/12/05)"
+      text: "Neueste: v1.0.0 (2026/12/05)"
       link: /de/changelog
     - theme: alt
       text: Videoanleitungen auf YouTube (in Arbeit)
@@ -30,7 +30,7 @@ features:
     details: Drei Typen zur Wahl – natürlich, dynamisch und ausgewogen. Auch danach lässt sich jeder Ausdruck einzeln umschalten.
     link: /de/guide/patterns
   - title: Spezialeffekte
-    details: Erröten, Tehe, Herzaugen, Tränen, zugekniffene Augen (><) und mehr – 13 Beispielausdrücke und Effektregler. Eigene Zeichnungen werden ebenfalls zu Effekten.
+    details: Erröten, Tehe, Herzaugen, Tränen, zugekniffene Augen (><) und mehr – 12 Beispielausdrücke und Effektregler. Eigene Zeichnungen werden ebenfalls zu Effekten.
     link: /de/guide/special-effects
   - title: Look
     details: Kontur, Randlicht, Schattierung und Augenbewegungsbereich auf derselben Skala wie in VRoid Studio. Auch Gesichtsnormalen und Linien am Mund lassen sich glätten.
@@ -63,70 +63,38 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 
 ## Neueste Änderungen
 
-**v0.3.19 (2026/12/05)**
+**v1.0.0 (2026/12/05)**
 
-- Webcam-Handgelenk behoben; neue Jito-Vorlage
+- Vollversion v1.0.0
 
-**v0.3.18 (2026/12/05)**
+**v0.4.10 (2026/12/05)**
 
-- Keine Firewall-Frage mehr beim Start
+- VMC senden schickt alle Knochen (keine T-Pose mehr in Warudo)
 
-**v0.3.17 (2026/12/05)**
+**v0.4.9 (2026/12/05)**
 
-- Webcam: „Tracking als Linien zeigen“
+- Die Augen folgen dem Blick von iFacialMocap und Webcam
 
-**v0.3.16 (2026/12/04)**
+**v0.4.8 (2026/12/05)**
 
-- Das Panel iFacialMocap / VMC öffnet sich in einem eigenen Fenster
+- Kopf auf/ab bei VRM 1.0 behoben
+- Look-Schaltfläche neben iFacialMocap / VMC
 
-**v0.3.15 (2026/12/04)**
+**v0.4.7 (2026/12/05)**
 
-- Webcam als Spiegelbild; neu „Kalibrieren“
-- Bewegungsdatenliste mit Symbolen
+- Modelle aus der VRoid Studio Beta werden erkannt
 
-**v0.3.14 (2026/12/04)**
+**v0.4.6 (2026/12/05)**
 
-- Schritt 1 der Grundtour behoben
+- „Speichern und beenden“ im Schließen-Dialog
 
-**v0.3.13 (2026/12/04)**
+**v0.4.4 (2026/12/05)**
 
-- Die obere Leiste zeigt nummerierte Schritte: „1 Laden › 2 Erstellen › 3 Anpassen“
-- Das Panel iFacialMocap / VMC kann ein eigenes Fenster werden
+- Panel iFacialMocap / VMC in der rechten Seitenleiste
 
-**v0.3.12 (2026/12/04)**
+**v0.4.2 (2026/12/05)**
 
-- Neue Quelle „Webcam“ (Probe): Ausdrücke, Kopf und Hände
-
-**v0.3.11 (2026/12/04)**
-
-- „Körper leicht mitbewegen“: der Körper folgt dem Kopf ein wenig
-- Herumfliegende Haare in den Vorschaubildern der Datenliste behoben
-
-**v0.3.10 (2026/12/04)**
-
-- Die Tour zeigt, was zu drücken und was nur anzusehen ist
-- Schnellerer Vergleich der Ausdruckstypen
-
-**v0.3.9 (2026/12/04)**
-
-- Beim Öffnen älterer Daten wird „ω-Mund (beide Lippen)“ automatisch hinzugefügt
-
-**v0.3.8 (2026/12/04)**
-
-- Die Schaltfläche „Handbuch“ in den App-Einstellungen öffnet jetzt dieses Handbuch
-
-**v0.3.7 (2026/12/04)**
-
-- „App beenden?“ erscheint nur noch bei ungespeicherten Änderungen
-- Der ω-Mund bekommt „ω-Mund (beide Lippen)“, der beide Lippen zusammen bewegt
-
-**v0.3.6 (2026/12/04)**
-
-- iFacialMocap und VMC sind jetzt eine Schaltfläche, das Panel lässt sich verschieben
-- Körperbewegungen aus VMC lassen sich ebenfalls aufnehmen und abspielen
-- Aufnahmen lassen sich auch als BVH und VRM-Animation exportieren (experimentell)
-- Neuer Spezialeffekt „Erröten – leichte Schraffur“, größere Herzaugen
-- „Ungespeicherte Änderungen“ direkt nach dem Speichern behoben
+- iFacialMocap und Webcam zusammen (Prototyp)
 
 Ältere Änderungen stehen im [Änderungsprotokoll](./changelog).
 

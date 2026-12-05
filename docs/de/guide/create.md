@@ -14,7 +14,7 @@ Auch nach dem Erstellen lässt sich umschalten.
 
 ## 2 Spezialeffekte hinzufügen
 
-- **Hinzufügen**: fügt die Spezialeffekt-Regler und 13 Beispielausdrücke hinzu. → [Spezialeffekte](./special-effects)
+- **Hinzufügen**: fügt die Spezialeffekt-Regler und 12 Beispielausdrücke hinzu. → [Spezialeffekte](./special-effects)
 - **Nicht hinzufügen**: ohne sie.
 
 ## 3 Geschlecht wählen

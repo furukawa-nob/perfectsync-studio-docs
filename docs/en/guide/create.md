@@ -14,7 +14,7 @@ You can still switch after creating.
 
 ## 2 Add special effects
 
-- **Add**: adds the special effect sliders and 13 sample expressions. → [Special effects](./special-effects)
+- **Add**: adds the special effect sliders and 12 sample expressions. → [Special effects](./special-effects)
 - **Do not add**: leaves them out.
 
 ## 3 Choose gender

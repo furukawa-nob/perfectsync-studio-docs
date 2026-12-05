@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Latest: v0.3.19 (2026/12/05)"
+      text: "Latest: v1.0.0 (2026/12/05)"
       link: /en/changelog
     - theme: alt
       text: How-to videos on YouTube (coming soon)
@@ -30,7 +30,7 @@ features:
     details: Choose from three types — Natural, Dynamic and Balanced. You can still switch each expression afterwards.
     link: /en/guide/patterns
   - title: Special effects
-    details: Add blushes, tehe, heart eyes, tears, squeezed eyes (><) and more — 13 sample expressions and effect sliders. Your own drawings can be effects too.
+    details: Add blushes, tehe, heart eyes, tears, squeezed eyes (><) and more — 12 sample expressions and effect sliders. Your own drawings can be effects too.
     link: /en/guide/special-effects
   - title: Look
     details: Adjust outline, rim light, shading and eye movement range on the same scale as VRoid Studio. You can also smooth the face normals and the lines around the mouth.
@@ -63,70 +63,38 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 
 ## Latest updates
 
-**v0.3.19 (2026/12/05)**
+**v1.0.0 (2026/12/05)**
 
-- Webcam wrist fixed; new Jito preset
+- Full version v1.0.0
 
-**v0.3.18 (2026/12/05)**
+**v0.4.10 (2026/12/05)**
 
-- No more firewall question at start
+- VMC output sends every bone (no more T-pose in Warudo)
 
-**v0.3.17 (2026/12/05)**
+**v0.4.9 (2026/12/05)**
 
-- Webcam: "Show tracking as lines"
+- The eyes follow the gaze from iFacialMocap and the webcam
 
-**v0.3.16 (2026/12/04)**
+**v0.4.8 (2026/12/05)**
 
-- The iFacialMocap / VMC panel opens in a window of its own
+- Fixed reversed head up/down on VRM 1.0
+- Look button next to iFacialMocap / VMC
 
-**v0.3.15 (2026/12/04)**
+**v0.4.7 (2026/12/05)**
 
-- Webcam moves like a mirror; new "Calibrate"
-- Motion data list with icon buttons
+- VRoid Studio beta models recognized
 
-**v0.3.14 (2026/12/04)**
+**v0.4.6 (2026/12/05)**
 
-- Fixed the basic tour's step 1
+- "Save and quit" in the closing dialog
 
-**v0.3.13 (2026/12/04)**
+**v0.4.4 (2026/12/05)**
 
-- The top bar shows numbered steps: "1 Load › 2 Create › 3 Adjust"
-- The iFacialMocap / VMC panel can become a separate window
+- iFacialMocap / VMC panel in the right side bar
 
-**v0.3.12 (2026/12/04)**
+**v0.4.2 (2026/12/05)**
 
-- New source "Webcam" (trial): reads expressions, head and hands
-
-**v0.3.11 (2026/12/04)**
-
-- "Move the body a little": the body follows the head slightly
-- Fixed hair flying about in the data list thumbnails
-
-**v0.3.10 (2026/12/04)**
-
-- The guided tour shows what to press and what is only to look at
-- Faster expression type comparison
-
-**v0.3.9 (2026/12/04)**
-
-- Opening older data adds "ω mouth (both lips)" automatically
-
-**v0.3.8 (2026/12/04)**
-
-- The Manual button in the app settings now opens this manual
-
-**v0.3.7 (2026/12/04)**
-
-- "Quit the app?" now appears only when there are unsaved changes
-- ω mouth gets "ω mouth (both lips)", which moves both lips together
-
-**v0.3.6 (2026/12/04)**
-
-- iFacialMocap and VMC are now one button, and the panel can be moved
-- Body motion from VMC can be recorded and played back too
-- Recordings can also be exported as BVH and VRM Animation (experimental)
-- New special effect "Blush – light hatching"; bigger heart eyes
-- Fixed "Unsaved changes" appearing right after saving
+- iFacialMocap and the webcam together (prototype)
 
 Earlier changes are in the [Changelog](./changelog).
 

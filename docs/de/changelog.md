@@ -2,6 +2,86 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
+## v1.0.0 (2026/12/05)
+
+- Vollversion v1.0.0. Einige Bezeichnungen geändert.
+
+## v0.4.10 (2026/12/05)
+
+- Weniger Flackern beim Blick von der Webcam.
+- VMC senden schickt jetzt neben dem Ausdruck alle Knochen und die Hüftposition mit, damit der Avatar in Warudo u. Ä. nicht mehr in T-Pose im Boden steckt. → [Per VMC senden](./guide/mocap#vmc-send)
+
+## v0.4.9 (2026/12/05)
+
+- Der Blick von iFacialMocap und der Webcam dreht jetzt die Augen (die Augenknochen), im Augenbereich des Looks. „In die Kamera schauen“ in der Vorschau hat Vorrang, wenn eingeschaltet.
+- Der Rahmen der Look-Schaltfläche leuchtet, solange der Look offen ist.
+
+## v0.4.8 (2026/12/05)
+
+- Behoben: Bei VRM-1.0-Modellen waren Kopf auf/ab und Neigung vertauscht.
+- Kopfbewegung sowie Gesicht und Hände von der Webcam folgen schneller.
+- Die Schaltfläche **Look** steht jetzt einzeln links neben iFacialMocap / VMC (nur im Bearbeitungsbildschirm). → [Look](./guide/look)
+- Das Panel iFacialMocap / VMC bleibt oben in der rechten Seitenleiste, auch bei offenem Look.
+
+## v0.4.7 (2026/12/05)
+
+- Modelle aus der VRoid Studio Beta (0.x) werden erkannt und so angezeigt. Die 52 Ausdrücke können nicht automatisch erstellt werden, aber die eigenen Formen des Modells lassen sich nutzen. → [Unterstützung je Modell](./guide/first)
+- Behoben: falscher Hinweis, Spezialeffekte seien für Nicht-VRoid-Modelle mit VRM 1.0 nicht verfügbar.
+- Das Panel iFacialMocap / VMC und das Look-Panel sind leicht eingefärbt.
+
+## v0.4.6 (2026/12/05)
+
+- Der Schließen-Dialog bietet jetzt „Speichern und beenden“, „Ohne Speichern beenden“ und „Abbrechen“.
+- Die geführte Tour folgt den aktuellen Bildschirmen.
+
+## v0.4.5 (2026/12/05)
+
+- Das Panel iFacialMocap / VMC in der rechten Seitenleiste zeigt alles ohne Scrollen und gleitet auf und zu.
+
+## v0.4.4 (2026/12/05)
+
+- Im Bearbeitungsbildschirm öffnet sich das Panel iFacialMocap / VMC oben in der rechten Seitenleiste (kein eigenes Fenster mehr).
+- Die Blick-BlendShapes (eyeLook) bewegen sich doppelt so weit (bei neu erstellten Ausdrücken).
+- Der Spezialausdruck Pokan (leere Augen) wird neuen Ausdrücken nicht mehr hinzugefügt (vorhandene bleiben).
+
+## v0.4.3 (2026/12/05)
+
+- Werden Hand- und Armposen empfangen, dreht „Körper leicht mitbewegen“ die Arme nicht mehr.
+- Bei iFacialMocap und Webcam zusammen wird der Zustand der Webcam angezeigt.
+
+## v0.4.2 (2026/12/05)
+
+- Webcam: Der Handrücken kann zur Kamera zeigen.
+- iFacialMocap und Webcam zusammen (Prototyp): Gesicht und Kopf von iFacialMocap, Hände und Arme von der Webcam. → [Von der Webcam empfangen](./guide/mocap#webcam)
+
+## v0.4.1 (2026/12/05)
+
+- Webcam: Handrichtung mit Handrücken zur Kamera und mit eingeklapptem Daumen (Peace-Zeichen) behoben.
+
+## v0.4.0 (2026/12/05)
+
+- Die Form „Jito“ (halb geschlossene Augen) wurde neu gemacht; die Vorlage hat jetzt Brauen, ein leichtes Lächeln und Erröten.
+- In Unity u. Ä. bearbeitete VRoid-Modelle können mit „Aktuelle Ausdrücke anpassen“ die VRoid-Funktionen (Mundkontur, Augentiefe, Spezialeffekte …) nutzen.
+- Behoben: Während der versteckten Effekte hielten empfangene Ausdrücke und Kopfbewegung an.
+
+## v0.3.23 (2026/12/05)
+
+- Webcam: Behoben, dass sich die Arme kreuzten, wenn nur eine Hand im Bild ist.
+- Webcam: Die Hände werden 3 Sekunden weiterverfolgt, wenn das Gesicht verdeckt ist.
+
+## v0.3.22 (2026/12/05)
+
+- Behoben: Das Fenster iFacialMocap / VMC füllte manchmal den Bildschirm.
+
+## v0.3.21 (2026/12/05)
+
+- Webcam-Hände: Behoben, dass Finger sich nicht streckten, der Daumen falsch knickte und das Tracking vor dem Gesicht abbrach.
+- Webcam-Hände: Der Abstand der Hand wird aus ihrer Größe im Bild geschätzt.
+
+## v0.3.20 (2026/12/05)
+
+- Die Karten unter „Mit einem zuletzt verwendeten Modell weitermachen“ füllen die Zeile bis zum rechten Rand.
+
 ## v0.3.19 (2026/12/05)
 
 - Behoben: Mit der Webcam drehte sich das Handgelenk falsch.

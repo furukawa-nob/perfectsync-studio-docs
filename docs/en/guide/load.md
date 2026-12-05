@@ -19,7 +19,7 @@ Once loaded, the version, the number of expressions, how many Perfect Sync expre
 
 You can add only special effects such as blushes and tears, and keep the current expressions as they are.
 
-- **Add**: adds the special effect sliders and 13 sample expressions. → [Special effects](./special-effects)
+- **Add**: adds the special effect sliders and 12 sample expressions. → [Special effects](./special-effects)
 - **Do not add**: carries on as it is.
 
 For non-VRoid models, add them from "Create" on the Adjust screen.

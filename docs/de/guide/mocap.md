@@ -4,14 +4,14 @@ Empfangen Sie Bewegungen aus der iPhone-App „iFacialMocap“ oder aus anderen 
 
 ## Panel öffnen
 
-Drücken Sie **iFacialMocap / VMC** in der oberen Leiste; das Panel öffnet sich in einem eigenen Fenster. Oben Empfang und Aufnahme, unten VMC senden.
+Im Bearbeitungsbildschirm öffnet **iFacialMocap / VMC** in der oberen Leiste das Panel oben in der rechten Seitenleiste (auf anderen Bildschirmen direkt unter der Schaltfläche). Oben Empfang und Aufnahme, unten VMC senden.
 
 ![Das Panel iFacialMocap / VMC](/images/mocap-panel.webp)
 
 - Lampe der Schaltfläche: grün beim Empfangen, rot beim Senden per VMC, abwechselnd grün und rot blinkend bei beidem.
-- Das Fenster öffnet sich immer nahe der oberen rechten Ecke des App-Fensters und kann auch außerhalb der App liegen.
-- Zum Schließen erneut **iFacialMocap / VMC** drücken oder das Fenster schließen.
-- Bei geöffnetem Panel können Sie im Anpassen-Bildschirm weiterarbeiten.
+- Unter dem Panel folgt die BlendShape-Liste. Das Panel bleibt oben, auch wenn der Look offen ist.
+- Erneut **iFacialMocap / VMC** drücken zum Schließen.
+- Sie können mit offenem Panel im Bearbeitungsbildschirm weiterarbeiten.
 
 ## Von iFacialMocap empfangen
 
@@ -25,6 +25,8 @@ Drücken Sie **iFacialMocap / VMC** in der oberen Leiste; das Panel öffnet sich
 - Beim ersten Empfang einer neuen Version kann die Windows-Firewall nachfragen. Erlauben Sie **private Netzwerke**.
 - **Kopfbewegung übernehmen**: bewegt auch die Kopfrichtung.
 - **Körper leicht mitbewegen**: der Körper folgt dem Kopf ein wenig (er dreht sich etwas mit und neigt sich etwas zur anderen Seite, wenn der Kopf sich neigt). Die Stärke stellt der Regler ein. Kommt per VMC eine Ganzkörperpose (mit Wirbelsäule), wird diese verwendet; mit Händen und Armen der Webcam funktioniert es zusammen.
+- **Blick**: Der empfangene Blick dreht die Augen des Modells (die Augenknochen), im Augenbereich des Looks. „In die Kamera schauen“ in der Vorschau hat Vorrang, wenn eingeschaltet.
+- **Mit der Webcam (Prototyp)**: Mit iFacialMocap als Quelle und eingeschaltetem **Körperpose übernehmen** kommen Gesicht und Kopf von iFacialMocap, Hände und Arme von der Webcam. Ihr Gesicht sollte auch im Bild der Webcam sein.
 
 ::: warning Der Port wird von einer anderen App verwendet
 Erscheint eine rote Warnung, schließen Sie die App, die den Port nutzt (VSeeFace, Warudo usw.), oder ändern Sie den Empfangsport.
@@ -33,7 +35,7 @@ Erscheint eine rote Warnung, schließen Sie die App, die den Port nutzt (VSeeFac
 ## Per VMC empfangen {#vmc-receive}
 
 1. Stellen Sie in der sendenden App diesen PC als Ziel ein (`127.0.0.1`, wenn es derselbe PC ist).
-2. Wählen Sie **VMC Protocol** als Quelle und passen Sie den Empfangsport an die sendende App an.
+2. Wählen Sie **VMC** als Quelle und passen Sie den Empfangsport an die sendende App an.
 3. Drücken Sie **Ausdrücke testen**.
 
 Empfangen werden die Ausdrücke (Perfect Sync) sowie Kopf- und Blickrichtung. Mit **Körperpose übernehmen** bewegen sich auch Arme, Hände und Beine.
@@ -60,7 +62,7 @@ Auch ohne iPhone kann die Webcam des PCs Ausdrücke und Kopfrichtung lesen. Sie 
 ::: details Mehr Details
 - Das Bild verlässt den PC nicht; es wird in der App ausgewertet.
 - Verwendet wird MediaPipe von Google (Apache-2.0).
-- Eine Kamera sieht keine Tiefe, daher werden die Hände in festem Abstand vor dem Körper angenommen.
+- Der Abstand der Hand wird aus ihrer Größe im Bild geschätzt.
 - Funktioniert die Kamera nicht, prüfen Sie in den Windows-Einstellungen (Datenschutz und Sicherheit → Kamera), ob Desktop-Apps die Kamera verwenden dürfen.
 :::
 
@@ -72,6 +74,12 @@ Senden Sie den aktuellen Ausdruck per VMC Protocol an eine andere App, um zu seh
 2. Drücken Sie **Senden starten**. Erneut drücken zum Stoppen.
 
 Beim Senden leuchtet die Lampe rot. Empfangene Bewegungen und abgespielte Aufnahmen werden mitgesendet.
+
+Damit sich der Avatar in der empfangenden App (Warudo u. Ä.) bewegt, werden neben dem Ausdruck alle Knochen und die Hüftposition gesendet (wie bei VSeeFace). Ohne Hand-Tracking werden die Arme in derselben T-Pose wie in der Vorschau gesendet.
+
+::: tip Wenn sich der Ausdruck in der empfangenden App nicht bewegt
+Ordnen Sie in Warudo unter „BlendShapes-Zuordnung“ des VMC-Empfängers die empfangenen Ausdrucksnamen den Ausdrücken des Modells zu.
+:::
 
 ::: info Testversion
 VMC senden ist eine Funktion der Vollversion.

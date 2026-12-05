@@ -22,7 +22,7 @@ Depending on how a model is built, they cannot be added. For non-VRoid models, c
 
 ## Sample expressions
 
-13 expressions are added under "Custom". Use them as they are or adjust them.
+12 expressions are added under "Custom". Use them as they are or adjust them.
 
 | Expression | What it is |
 |---|---|
@@ -36,7 +36,6 @@ Depending on how a model is built, they cannot be added. For non-VRoid models, c
 | PSFX_DullEyes | Lifeless eyes |
 | PSFX_Namida | Teary eyes |
 | PSFX_Goukyuu | Sobbing |
-| PSFX_Pokan | Blank stare eyes (trial) |
 | PSFX_Jito | Half-lidded stare (trial) |
 | PSFX_Kyu | Squeezed eyes (><) (trial) |
 
@@ -55,7 +54,7 @@ They are listed under "Special effects" in the BlendShape list and can be combin
 - Eye stars, big eye stars, heart eyes, swirly eyes
 - Flat eyes, pale eyes, lifeless eyes
 - Pale shadow, sweat, tears, sobbing tears
-- Squeezed eyes (><), blank stare eyes, half-lidded stare
+- Squeezed eyes (><), half-lidded stare
 
 ## Using your own images
 
