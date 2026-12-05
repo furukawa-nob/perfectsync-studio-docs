@@ -22,22 +22,23 @@ Die Bilder in diesem Handbuch zeigen die App auf Japanisch. Die Schaltflächenna
 
 ### Unterstützung nach Modell {#model-support}
 
-Hauptziel sind Modelle aus VRoid Studio.
+Hauptziel sind Modelle aus VRoid Studio. „VRM 0.x / 1.x“ sind Modelle aus VRoid Studio 1.x oder neuer, „VRoid Beta“ sind Modelle aus der VRoid Studio Beta (0.x).
 
-| Funktion | VRoid (VRM 0.x) | VRoid (VRM 1.x) | Andere VRM |
-|---|:---:|:---:|:---:|
-| 52 Ausdrücke erstellen | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *1 |
-| Ausdruckstypen A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| Spezialeffekte | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *2 |
-| Blinzelform (geschlossenes / lächelndes Auge) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| Anpassen, Look, Qualitätsprüfung | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| Mit Bewegung testen, aufnehmen | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| Einstellungen übernehmen | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *3 |
-| VRM exportieren | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Funktion | VRM 0.x | VRM 1.x | VRoid Beta | Andere VRM |
+|---|:---:|:---:|:---:|:---:|
+| 52 Ausdrücke erstellen | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *4 | <span class="mark-part">△</span> *1 |
+| Ausdruckstypen A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| Spezialeffekte | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *2 | <span class="mark-part">△</span> *2 |
+| Blinzelform (geschlossenes / lächelndes Auge) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| Anpassen, Look, Qualitätsprüfung | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Mit Bewegung testen, aufnehmen | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Einstellungen übernehmen | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *3 | <span class="mark-part">△</span> *3 |
+| VRM exportieren | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
 
 *1 Weist vorhandene Formen des Modells zu. Neue Formen werden nicht erstellt.<br>
 *2 Verfügbar, sobald die Materialien für Gesichtshaut und Iris gewählt sind (experimentell).<br>
-*3 Nur Ausdrücke, deren Formen gleich heißen, werden übernommen.
+*3 Nur Ausdrücke, deren Formen gleich heißen, werden übernommen.<br>
+*4 Das Gesicht ist anders aufgebaut als beim heutigen VRoid, daher können die Ausdrücke nicht automatisch erstellt werden. Stattdessen werden die eigenen Formen des Modells (Blinzeln, Mund, Brauen usw.) zugeordnet (experimentell).
 
 ::: details Bearbeitete VRoid-Modelle – Richtwerte
 | Zustand des Modells | Unterstützung |

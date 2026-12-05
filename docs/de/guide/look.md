@@ -1,6 +1,6 @@
 # Look (Aussehen)
 
-Drücken Sie **Look** in der oberen Leiste, wird die rechte Seite zum Look-Bereich. Erneut drücken, um zurückzukehren.
+Drücken Sie im Bearbeitungsbildschirm **Look** in der oberen Leiste links neben **iFacialMocap / VMC**, wird die rechte Seite zum Look-Bereich. Erneut drücken, um zurückzukehren.
 
 ![Look](/images/look.webp)
 

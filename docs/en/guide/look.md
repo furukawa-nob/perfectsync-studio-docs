@@ -1,6 +1,6 @@
 # Look (appearance)
 
-Press **Look** in the top bar and the right side turns into the Look panel. Press it again to go back.
+On the edit screen, press **Look** in the top bar, left of **iFacialMocap / VMC**, and the right side turns into the Look panel. Press it again to go back.
 
 ![Look](/images/look.webp)
 

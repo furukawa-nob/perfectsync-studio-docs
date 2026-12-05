@@ -118,3 +118,6 @@
 .abc-compare video { display: block; width: 100%; height: auto; border-radius: 8px; }
 .abc-labels { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 8px; text-align: center; font-weight: 600; font-size: 14px; }
 .abc-compare figcaption { margin-top: 4px; text-align: center; font-size: 13px; color: var(--vp-c-text-2); }
+
+/* Column heads of tables stay on one line. */
+.vp-doc th{white-space:nowrap}

@@ -22,22 +22,23 @@ VRM 모델에 **퍼펙트 싱크** 표정을 만들어 VRM으로 내보내는 Wi
 
 ### 모델별 지원표 {#model-support}
 
-VRoid Studio로 만든 모델이 주 대상입니다.
+VRoid Studio로 만든 모델이 주 대상입니다.「VRM 0.x / 1.x」는 VRoid Studio 1.x 이후로 만든 모델, 「VRoid 베타판」은 VRoid Studio 베타판(0.x)으로 만든 모델입니다.
 
-| 기능 | VRoid (VRM 0.x) | VRoid (VRM 1.x) | VRoid 이외 VRM |
-|---|:---:|:---:|:---:|
-| 52개 표정 생성 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※1 |
-| 표정 타입 A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| 특수 효과 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※2 |
-| 깜빡임 모양(감은 눈／웃는 눈) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| 표정 조정·룩·품질 진단 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| 움직여서 확인·녹화 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| 설정 이어받기 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※3 |
-| VRM 내보내기 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 기능 | VRM 0.x | VRM 1.x | VRoid 베타판 | VRoid 이외 |
+|---|:---:|:---:|:---:|:---:|
+| 52개 표정 생성 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※4 | <span class="mark-part">△</span> ※1 |
+| 표정 타입 A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| 특수 효과 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※2 | <span class="mark-part">△</span> ※2 |
+| 깜빡임 모양(감은 눈／웃는 눈) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| 표정 조정·룩·품질 진단 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 움직여서 확인·녹화 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 설정 이어받기 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※3 | <span class="mark-part">△</span> ※3 |
+| VRM 내보내기 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
 
 ※1 모델에 있는 형태를 할당합니다. 새 형태는 만들지 않습니다.<br>
 ※2 얼굴 피부와 눈동자의 머티리얼을 고르면 쓸 수 있습니다(실험적).<br>
-※3 같은 이름의 형태가 있는 표정만 이어받을 수 있습니다.
+※3 같은 이름의 형태가 있는 표정만 이어받을 수 있습니다.<br>
+※4 얼굴 구조가 현재 VRoid와 달라 자동으로 만들 수 없습니다. 모델에 있는 형태(눈 깜빡임, 입, 눈썹 등)를 할당합니다(실험적).
 
 ::: details 가공한 VRoid 모델의 기준
 | 모델 상태 | 지원 |

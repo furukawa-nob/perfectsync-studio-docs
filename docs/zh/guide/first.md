@@ -22,22 +22,23 @@ Perfect Sync 是把 iPhone 捕捉的 52 种脸部动作（嘴、眼、眉等）�
 
 ### 各类模型的支持情况 {#model-support}
 
-主要对象是用 VRoid Studio 制作的模型。
+主要对象是用 VRoid Studio 制作的模型。“VRM 0.x / 1.x”是用 VRoid Studio 1.x 及以后版本制作的模型，“VRoid 测试版”是用 VRoid Studio 测试版（0.x）制作的模型。
 
-| 功能 | VRoid（VRM 0.x） | VRoid（VRM 1.x） | VRoid 以外的 VRM |
-|---|:---:|:---:|:---:|
-| 创建 52 个表情 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※1 |
-| 表情类型 A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| 特殊效果 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※2 |
-| 眨眼形状（闭眼／笑眼） | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| 调整表情・外观・质量检查 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| 驱动确认・录制 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| 继承设置 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※3 |
-| 导出 VRM | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 功能 | VRM 0.x | VRM 1.x | VRoid 测试版 | VRoid 以外 |
+|---|:---:|:---:|:---:|:---:|
+| 创建 52 个表情 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※4 | <span class="mark-part">△</span> ※1 |
+| 表情类型 A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| 特殊效果 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※2 | <span class="mark-part">△</span> ※2 |
+| 眨眼形状（闭眼／笑眼） | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| 调整表情・外观・质量检查 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 驱动确认・录制 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 继承设置 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※3 | <span class="mark-part">△</span> ※3 |
+| 导出 VRM | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
 
 ※1 分配模型已有的形状，不会创建新形状。<br>
 ※2 选择脸部皮肤和瞳孔的材质后可用（实验性）。<br>
-※3 只能继承具有同名形状的表情。
+※3 只能继承具有同名形状的表情。<br>
+※4 脸部结构与现在的 VRoid 不同，无法自动创建。会改为分配模型自带的形状（眨眼、嘴、眉毛等）（实验性）。
 
 ::: details 经过加工的 VRoid 模型参考
 | 模型状态 | 支持 |

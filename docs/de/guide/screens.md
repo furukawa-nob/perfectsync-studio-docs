@@ -9,10 +9,10 @@ Die Leiste oben enthält die Arbeitsschritte und die wichtigsten Aktionen.
 | Schaltfläche | Funktion |
 |---|---|
 | Laden · Erstellen · Anpassen | Die Arbeitsschritte. Ein Klick wechselt zum Bildschirm. |
-| Look | Linien, Schatten und andere Details des Aussehens. → [Look](./look) |
 | Speichern | Arbeit speichern und Einstellungsdaten exportieren. → [Speichern und exportieren](./export) |
 | Ausdrucksbogen | Eine Übersicht der Ausdrücke als Bild. → [Ausdrucksbogen](./sheet) |
 | VRM exportieren | Exportiert das VRM. |
+| Look (nur im Bearbeitungsbildschirm) | Linien, Schatten und andere Details des Aussehens. → [Look](./look) |
 | iFacialMocap / VMC | Bewegung empfangen und aufnehmen, VMC senden. → [iFacialMocap und VMC](./mocap) |
 | Zahnrad | App-Einstellungen. → [App-Einstellungen](./settings) |
 

@@ -22,22 +22,23 @@ Perfect Sync передаёт модели напрямую 52 вида движ
 
 ### Поддержка по типам моделей {#model-support}
 
-Основная цель — модели, сделанные в VRoid Studio.
+Основная цель — модели, сделанные в VRoid Studio. «VRM 0.x / 1.x» — модели из VRoid Studio 1.x и новее, «VRoid бета» — модели из бета-версии VRoid Studio (0.x).
 
-| Функция | VRoid (VRM 0.x) | VRoid (VRM 1.x) | Другие VRM |
-|---|:---:|:---:|:---:|
-| Создание 52 выражений | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *1 |
-| Типы выражений A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| Спецэффекты | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *2 |
-| Форма моргания (закрытый / улыбающийся глаз) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| Настройка, облик, проверка качества | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| Проверка движением, запись | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| Перенос настроек | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *3 |
-| Экспорт VRM | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Функция | VRM 0.x | VRM 1.x | VRoid бета | Другие VRM |
+|---|:---:|:---:|:---:|:---:|
+| Создание 52 выражений | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *4 | <span class="mark-part">△</span> *1 |
+| Типы выражений A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| Спецэффекты | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *2 | <span class="mark-part">△</span> *2 |
+| Форма моргания (закрытый / улыбающийся глаз) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| Настройка, облик, проверка качества | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Проверка движением, запись | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Перенос настроек | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *3 | <span class="mark-part">△</span> *3 |
+| Экспорт VRM | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
 
 *1 Назначаются формы, которые уже есть в модели. Новые формы не создаются.<br>
 *2 Доступно после выбора материалов кожи лица и радужки (экспериментально).<br>
-*3 Переносятся только выражения, у которых есть формы с теми же именами.
+*3 Переносятся только выражения, у которых есть формы с теми же именами.<br>
+*4 Лицо устроено иначе, чем в нынешнем VRoid, поэтому выражения нельзя создать автоматически. Вместо этого назначаются собственные формы модели (моргание, рот, брови и т. п.) (экспериментально).
 
 ::: details Изменённые модели VRoid — ориентир
 | Состояние модели | Поддержка |

@@ -18,22 +18,23 @@ VRM モデルに **パーフェクトシンク** の表情を作って、VRM と
 
 ### モデルごとの対応表
 
-VRoid Studio で作ったモデルが主な対象です。
+VRoid Studio で作ったモデルが主な対象です。「VRM 0.x / 1.x」は VRoid Studio 1.x 以降で作ったモデル、「VRoid ベータ版」は VRoid Studio ベータ版（0.x）で作ったモデルです。
 
-| 機能 | VRoid（VRM 0.x） | VRoid（VRM 1.x） | VRoid 以外の VRM |
-|---|:---:|:---:|:---:|
-| 52 表情の作成 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※1 |
-| 表情タイプ A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| 特殊効果 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※2 |
-| まばたきの形（閉じ目／にっこり目） | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| 表情の調整・ルック・品質診断 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| 動かして確認・録画 | <span class="mark-ok">○</span>  | <span class="mark-ok">○</span>  | <span class="mark-ok">○</span>  |
-| 設定の引き継ぎ | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※3 |
-| VRM の書き出し | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 機能 | VRM 0.x | VRM 1.x | VRoid ベータ版 | VRoid 以外 |
+|---|:---:|:---:|:---:|:---:|
+| 52 表情の作成 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※4 | <span class="mark-part">△</span> ※1 |
+| 表情タイプ A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| 特殊効果 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※2 | <span class="mark-part">△</span> ※2 |
+| まばたきの形（閉じ目／にっこり目） | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| 表情の調整・ルック・品質診断 | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| 動かして確認・録画 | <span class="mark-ok">○</span>  | <span class="mark-ok">○</span>  | <span class="mark-ok">○</span> | <span class="mark-ok">○</span>  |
+| 設定の引き継ぎ | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> ※3 | <span class="mark-part">△</span> ※3 |
+| VRM の書き出し | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
 
 ※1 モデルにある形状を割り当てます。新しい形状は作りません。<br>
 ※2 顔の肌と瞳のマテリアルを選ぶと使えます（実験的）。<br>
-※3 同じ名前の形状がある表情だけ引き継げます。
+※3 同じ名前の形状がある表情だけ引き継げます。<br>
+※4 顔の作りが今の VRoid と違うため、自動では作れません。モデルにある形状（まばたき・口・眉など）を割り当てます（実験的）。
 
 ::: details 加工した VRoid モデルの目安
 | モデルの状態 | 対応 |

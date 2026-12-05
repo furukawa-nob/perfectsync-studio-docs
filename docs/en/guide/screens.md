@@ -9,10 +9,10 @@ The bar at the top holds the work steps and the main actions.
 | Button | What it does |
 |---|---|
 | Load · Create · Adjust | The work steps. Press one to go to that screen. |
-| Look | Tidies up lines, shading and other details of the appearance. → [Look](./look) |
 | Save | Saves your work and exports settings data. → [Save and export](./export) |
 | Expression sheet | Makes an overview image of the expressions. → [Expression sheet](./sheet) |
 | Export VRM | Exports the VRM. |
+| Look (edit screen only) | Tidies up lines, shading and other details of the appearance. → [Look](./look) |
 | iFacialMocap / VMC | Receiving and recording motion, and VMC output. → [iFacialMocap & VMC](./mocap) |
 | Gear | App settings. → [App settings](./settings) |
 

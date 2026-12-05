@@ -22,22 +22,23 @@ The pictures in this manual show the app in Japanese. Button names in the text f
 
 ### Support by model {#model-support}
 
-Models made with VRoid Studio are the main target.
+Models made with VRoid Studio are the main target. “VRM 0.x / 1.x” are models made with VRoid Studio 1.x or later; “VRoid beta” are models made with the VRoid Studio beta (0.x).
 
-| Feature | VRoid (VRM 0.x) | VRoid (VRM 1.x) | Other VRM |
-|---|:---:|:---:|:---:|
-| Making the 52 expressions | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *1 |
-| Expression types A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| Special effects | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *2 |
-| Blink shape (closed eye / smiling eye) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> |
-| Adjusting, Look, quality check | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| Testing with motion, recording | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
-| Carrying settings over | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *3 |
-| Exporting VRM | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Feature | VRM 0.x | VRM 1.x | VRoid beta | Other VRM |
+|---|:---:|:---:|:---:|:---:|
+| Making the 52 expressions | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *4 | <span class="mark-part">△</span> *1 |
+| Expression types A / B / C | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| Special effects | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *2 | <span class="mark-part">△</span> *2 |
+| Blink shape (closed eye / smiling eye) | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-no">×</span> | <span class="mark-no">×</span> |
+| Adjusting, Look, quality check | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Testing with motion, recording | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
+| Carrying settings over | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-part">△</span> *3 | <span class="mark-part">△</span> *3 |
+| Exporting VRM | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> | <span class="mark-ok">○</span> |
 
 *1 Assigns shapes the model already has. No new shapes are made.<br>
 *2 Available once you choose the face skin and iris materials (experimental).<br>
-*3 Only expressions whose shapes have the same names are carried over.
+*3 Only expressions whose shapes have the same names are carried over.<br>
+*4 The face is built differently from today’s VRoid, so the expressions cannot be made automatically. The model’s own shapes (blinks, mouth, brows and so on) are assigned instead (experimental).
 
 ::: details Edited VRoid models — a rough guide
 | State of the model | Support |
