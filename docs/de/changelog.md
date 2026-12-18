@@ -2,12 +2,12 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
-## v1.0.2 (2026/12/17)
+## v1.2.0 (2026/12/18)
 
-- Behoben: Spezialeffekte (zugekniffene Augen, Tränen beim Weinen und andere) konnten wie schwarze Blöcke oder eckige Streifen aussehen, wenn das exportierte VRM in anderen Apps wie VRM Posing Desktop geöffnet wurde. Mit v1.0.2 erneut exportieren, um ein Modell zu korrigieren.
-- Der japanische Name eines Ausdrucks wird jetzt im exportierten VRM gespeichert. Er kommt zurück, wenn dieses VRM erneut geöffnet oder als Quelle zum Übernehmen gewählt wird (VRMs, die mit v1.0.2 oder neuer exportiert wurden).
+- Behoben: Spezialeffekte (zugekniffene Augen, Tränen beim Weinen und andere) konnten wie schwarze Blöcke oder eckige Streifen aussehen, wenn das exportierte VRM in anderen Apps wie VRM Posing Desktop geöffnet wurde. Mit v1.2.0 erneut exportieren, um ein Modell zu korrigieren.
+- Der japanische Name eines Ausdrucks wird jetzt im exportierten VRM gespeichert. Er kommt zurück, wenn dieses VRM erneut geöffnet oder als Quelle zum Übernehmen gewählt wird (VRMs, die mit v1.2.0 oder neuer exportiert wurden).
 - Mit „Eigenes Bild verwenden“ hinzugefügte Effekte verschwinden nicht mehr, wenn ein von Unity (UniVRM) oder einem anderen Werkzeug neu gespeichertes VRM geöffnet wird (sie heißen dann „カスタム1“ usw.).
-- Beim Öffnen eines von Unity (UniVRM) oder einem anderen Werkzeug neu gespeicherten VRM werden Einstellungen wie japanische Namen, Ausdruckstypen und Augentiefe wiederhergestellt, wenn das Modell auf demselben PC exportiert wurde (Modelle, die mit v1.0.2 oder neuer exportiert wurden; dabei erscheint ein Hinweis).
+- Beim Öffnen eines von Unity (UniVRM) oder einem anderen Werkzeug neu gespeicherten VRM werden Einstellungen wie japanische Namen, Ausdruckstypen und Augentiefe wiederhergestellt, wenn das Modell auf demselben PC exportiert wurde (Modelle, die mit v1.2.0 oder neuer exportiert wurden; dabei erscheint ein Hinweis).
 - Behoben: Die Datei wurde bei jedem Export eines von Unity (UniVRM) oder einem anderen Werkzeug neu gespeicherten VRM größer.
 
 ## v1.0.1 (2026/12/12)

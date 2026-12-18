@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Последняя: v1.0.2 (2026/12/17)"
+      text: "Последняя: v1.2.0 (2026/12/18)"
       link: /ru/changelog
     - theme: alt
       text: Видео на YouTube (скоро)
@@ -63,7 +63,7 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 
 ## Последние изменения
 
-**v1.0.2 (2026/12/17)**
+**v1.2.0 (2026/12/18)**
 
 - Исправлено: спецэффекты выглядели чёрными в других приложениях
 - Японские названия выражений сохраняются в VRM; настройки переживают пересохранение в Unity (UniVRM)

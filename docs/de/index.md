@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Neueste: v1.0.2 (2026/12/17)"
+      text: "Neueste: v1.2.0 (2026/12/18)"
       link: /de/changelog
     - theme: alt
       text: Videoanleitungen auf YouTube (in Arbeit)
@@ -63,7 +63,7 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 
 ## Neueste Änderungen
 
-**v1.0.2 (2026/12/17)**
+**v1.2.0 (2026/12/18)**
 
 - Behoben: Spezialeffekte sahen in anderen Apps schwarz aus
 - Japanische Ausdrucksnamen werden im VRM gespeichert; Einstellungen überstehen das Neuspeichern in Unity (UniVRM)
