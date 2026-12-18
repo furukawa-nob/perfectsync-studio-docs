@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v1.0.0（2026/12/05）
+      text: 最新：v1.0.2（2026/12/17）
       link: /zh/changelog
     - theme: alt
       text: 在 YouTube 观看教程（准备中）
@@ -62,6 +62,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新更新
+
+**v1.0.2（2026/12/17）**
+
+- 修复在其他应用中特殊效果显示为黑色的问题
+- 表情的日文名保存到 VRM；经 Unity（UniVRM）重新保存后设置也会保留
+
+**v1.0.1（2026/12/12）**
+
+- 修复自制特殊效果数值变回 0、眼白穿出皮肤等问题
 
 **v1.0.0（2026/12/05）**
 

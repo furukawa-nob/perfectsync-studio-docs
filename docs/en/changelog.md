@@ -2,6 +2,22 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v1.0.2 (2026/12/17)
+
+- Fixed: special effects (squeezed eyes, tears of crying and others) could look like black blocks or square bands when the exported VRM was opened in other apps such as VRM Posing Desktop. Export again with v1.0.2 to fix a model.
+- The Japanese name given to an expression is now saved in the exported VRM. It comes back when that VRM is opened again or chosen as the model to copy from (VRMs exported with v1.0.2 or later).
+- Effects added with "Use my own image" no longer disappear when a VRM saved again by Unity (UniVRM) or another tool is opened (they are named "カスタム1" and so on).
+- When a VRM saved again by Unity (UniVRM) or another tool is opened, settings such as Japanese names, expression types and eye depth are put back if the model was exported on the same PC (models exported with v1.0.2 or later; a notice is shown when this happens).
+- Fixed: the file grew every time a VRM saved again by Unity (UniVRM) or another tool was exported.
+
+## v1.0.1 (2026/12/12)
+
+- Fixed: the values of effects added with "Use my own image" went back to 0 when work was continued from saved data.
+- On models whose eye whites show through the skin, the whites are now kept inside the skin (fixed automatically when the model is opened).
+- Fixed: an outline appeared at the neck seam of exported VRoid models when the head tilted back.
+- Squeezed eyes: fixed a thin line above the eyes and the marks overlapping the hair beside the eyes. Eye shadow painted above the eyelid is hidden as well.
+- Fixed: a gap line at the neck seam in expression types B and C when the jaw moves sideways (jawLeft / jawRight).
+
 ## v1.0.0 (2026/12/05)
 
 - Full version v1.0.0. Some labels changed.

@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Latest: v1.0.0 (2026/12/05)"
+      text: "Latest: v1.0.2 (2026/12/17)"
       link: /en/changelog
     - theme: alt
       text: How-to videos on YouTube (coming soon)
@@ -62,6 +62,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Latest updates
+
+**v1.0.2 (2026/12/17)**
+
+- Fixed special effects looking black in other apps
+- Japanese expression names are saved in the VRM; settings survive a re-save by Unity (UniVRM)
+
+**v1.0.1 (2026/12/12)**
+
+- Fixed custom effect values going back to 0, eye whites showing through the skin, and more
 
 **v1.0.0 (2026/12/05)**
 

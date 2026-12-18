@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 최신：v1.0.0 (2026/12/05)
+      text: 최신：v1.0.2 (2026/12/17)
       link: /ko/changelog
     - theme: alt
       text: YouTube에서 사용법 보기(준비 중)
@@ -62,6 +62,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 최신 업데이트
+
+**v1.0.2 (2026/12/17)**
+
+- 다른 앱에서 특수 효과가 검게 보이는 문제를 수정
+- 표정의 일본어 이름을 VRM에 저장. Unity(UniVRM)에서 다시 저장해도 설정이 남도록
+
+**v1.0.1 (2026/12/12)**
+
+- 직접 만든 특수 효과의 값이 0으로 돌아가는 문제, 흰자위가 피부를 뚫는 문제 등을 수정
 
 **v1.0.0 (2026/12/05)**
 

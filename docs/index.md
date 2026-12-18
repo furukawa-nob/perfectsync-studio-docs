@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v1.0.0（2026/12/05）
+      text: 最新：v1.0.2（2026/12/17）
       link: /changelog
     - theme: alt
       text: YouTubeで使い方を見る（準備中）
@@ -64,6 +64,15 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新の更新
+
+**v1.0.2（2026/12/17）**
+
+- 他のアプリで特殊効果が黒く見える不具合を修正
+- 表情の日本語名をVRMに保存。Unity（UniVRM）で保存し直しても設定が残るように
+
+**v1.0.1（2026/12/12）**
+
+- 自作の特殊効果の値が 0 に戻る不具合、白目が肌を突き抜ける不具合などを修正
 
 **v1.0.0（2026/12/05）**
 
