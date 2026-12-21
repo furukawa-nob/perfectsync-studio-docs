@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 최신：v1.2.0 (2026/12/18)
+      text: 최신：v1.2.1 (2026/12/21)
       link: /ko/changelog
     - theme: alt
       text: YouTube에서 사용법 보기(준비 중)
@@ -62,6 +62,10 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 최신 업데이트
+
+**v1.2.1 (2026/12/21)**
+
+- 추가한 표정을 삭제할 수 있게 되었습니다(오른쪽 클릭 → 삭제 버튼)
 
 **v1.2.0 (2026/12/18)**
 

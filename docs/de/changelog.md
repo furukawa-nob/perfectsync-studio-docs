@@ -2,6 +2,12 @@
 
 Änderungen der Vollversion (Betatestversion), neueste zuerst.
 
+## v1.2.1 (2026/12/21)
+
+- Hinzugefügte Ausdrücke können jetzt gelöscht werden. Der Dialog mit den Ausdruckseinstellungen (Rechtsklick auf einen Ausdruck) hat eine Löschen-Schaltfläche, angezeigt als 「この表情を削除」. Rückgängig (Strg+Z) stellt den Ausdruck wieder her. → [Ausdrücke anpassen](./guide/edit)
+- Die Standardausdrücke von VRM und die 52 Perfect-Sync-Ausdrücke können nicht gelöscht werden (es wird keine Schaltfläche angezeigt). Kopien davon können gelöscht werden.
+- Neue und umbenannte Ausdrücke können die Standardnamen von VRM 0.x (joy, fun, sorrow, a, i, u, e, o) nicht mehr verwenden.
+
 ## v1.2.0 (2026/12/18)
 
 - Behoben: Spezialeffekte (zugekniffene Augen, Tränen beim Weinen und andere) konnten wie schwarze Blöcke oder eckige Streifen aussehen, wenn das exportierte VRM in anderen Apps wie VRM Posing Desktop geöffnet wurde. Mit v1.2.0 erneut exportieren, um ein Modell zu korrigieren.

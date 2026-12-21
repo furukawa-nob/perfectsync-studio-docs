@@ -2,6 +2,12 @@
 
 Changes to the full version (beta test version), newest first.
 
+## v1.2.1 (2026/12/21)
+
+- Added expressions can now be deleted. The expression settings dialog (right-click an expression) has a delete button, shown as 「この表情を削除」. Undo (Ctrl+Z) brings the expression back. → [Adjust expressions](./guide/edit)
+- The standard VRM expressions and the 52 perfect sync expressions cannot be deleted (no button is shown). Copies made from them can be deleted.
+- New and renamed expressions can no longer use the standard VRM 0.x names (joy, fun, sorrow, a, i, u, e, o).
+
 ## v1.2.0 (2026/12/18)
 
 - Fixed: special effects (squeezed eyes, tears of crying and others) could look like black blocks or square bands when the exported VRM was opened in other apps such as VRM Posing Desktop. Export again with v1.2.0 to fix a model.

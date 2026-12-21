@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: 最新：v1.2.0（2026/12/18）
+      text: 最新：v1.2.1（2026/12/21）
       link: /changelog
     - theme: alt
       text: YouTubeで使い方を見る（準備中）
@@ -64,6 +64,10 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## 最新の更新
+
+**v1.2.1（2026/12/21）**
+
+- 追加した表情を削除できるように（右クリック →「この表情を削除」）
 
 **v1.2.0（2026/12/18）**
 

@@ -14,7 +14,7 @@ Links die Ausdrucksliste, in der Mitte das Modell, rechts die BlendShapes.
 - **L/R synchron**: passt linke und rechte Ausdrücke gemeinsam an. Auch die Ausdruckstypen gleichen sich an.
 - **Geändert**: zeigt nur Ausdrücke mit geänderten Einstellungen (ihre Namen werden blau).
 
-Mit den Pfeiltasten auswählen, per Ziehen umsortieren. Rechtsklick für Ausdruckseinstellungen oder einzelnes Speichern.
+Mit den Pfeiltasten auswählen, per Ziehen umsortieren. Rechtsklick für Ausdruckseinstellungen oder einzelnes Speichern. Einen hinzugefügten Ausdruck löschen Sie mit der Löschen-Schaltfläche im selben Dialog (angezeigt als 「この表情を削除」; Rückgängig stellt ihn wieder her). Die Standardausdrücke von VRM und die 52 Perfect-Sync-Ausdrücke können nicht gelöscht werden, für sie wird keine Schaltfläche angezeigt.
 
 ::: details So funktioniert L/R synchron
 - Die Formen der rechten Seite erscheinen gemeinsam in der linken Zeile (Namen beginnen mit L/R).

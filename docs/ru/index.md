@@ -16,7 +16,7 @@ hero:
       text: BOOTH
       link: https://furukaworks.booth.pm/
     - theme: alt
-      text: "Последняя: v1.2.0 (2026/12/18)"
+      text: "Последняя: v1.2.1 (2026/12/21)"
       link: /ru/changelog
     - theme: alt
       text: Видео на YouTube (скоро)
@@ -62,6 +62,10 @@ import {VPButton, VPHomeFeatures} from 'vitepress/theme';
 <div class="home-news vp-doc">
 
 ## Последние изменения
+
+**v1.2.1 (2026/12/21)**
+
+- Добавленные выражения теперь можно удалять (правый щелчок → кнопка удаления)
 
 **v1.2.0 (2026/12/18)**
 

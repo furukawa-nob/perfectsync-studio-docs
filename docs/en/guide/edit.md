@@ -14,7 +14,7 @@ The list of expressions is on the left, the model in the middle and the BlendSha
 - **Sync L/R**: adjusts left and right expressions together. The expression types match on both sides too.
 - **Changed**: shows only expressions whose settings you changed (their names turn blue).
 
-Select with the up/down keys and drag to reorder. Right-click for the expression's settings or to save it on its own.
+Select with the up/down keys and drag to reorder. Right-click for the expression's settings or to save it on its own. An expression you added can be deleted with the delete button in the same dialog (shown as 「この表情を削除」; Undo brings it back). The standard VRM expressions and the 52 perfect sync expressions cannot be deleted, so no button is shown for them.
 
 ::: details How Sync L/R works
 - The right-side shapes are shown together on the left row (names start with L/R).
